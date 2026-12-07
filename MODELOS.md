@@ -30,13 +30,19 @@ LoRA (rank 16, alpha 32, all linear layers, 3 epochs, lr 2e-4) merged into the b
 
 | File in `~/models` | Base model (training) | SHA-256 | Download |
 |---|---|---|---|
-| `gemma3-270m-cypress-ft-q8_0.gguf` | `unsloth/gemma-3-270m-it` | `81b88b71ee55e0ad1dad7f9564aad052cf9bd9c8ab7f365338a9553d3c488437` | _to be published_ |
-| `qwen2.5-0.5b-cypress-ft-q8_0.gguf` | `Qwen/Qwen2.5-0.5B-Instruct` | `c991b092b9e1136a782c93a057d90d4cd86e1966da24c3ab4669138bbfb31667` | _to be published_ |
-| `qwen2.5-coder-0.5b-cypress-ft-q8_0.gguf` | `Qwen/Qwen2.5-Coder-0.5B-Instruct` | `7fc06e065ca01ce0738d421e148a8d956638dea81e9581121ca6ffeb22d17a2c` | _to be published_ |
+| `gemma3-270m-cypress-ft-q8_0.gguf` | `unsloth/gemma-3-270m-it` | `81b88b71ee55e0ad1dad7f9564aad052cf9bd9c8ab7f365338a9553d3c488437` | [download](https://github.com/allangstxra/llm-slm-e2e-test-generation/releases/download/v1.0-modelos/gemma3-270m-cypress-ft-q8_0.gguf) |
+| `qwen2.5-0.5b-cypress-ft-q8_0.gguf` | `Qwen/Qwen2.5-0.5B-Instruct` | `c991b092b9e1136a782c93a057d90d4cd86e1966da24c3ab4669138bbfb31667` | [download](https://github.com/allangstxra/llm-slm-e2e-test-generation/releases/download/v1.0-modelos/qwen2.5-0.5b-cypress-ft-q8_0.gguf) |
+| `qwen2.5-coder-0.5b-cypress-ft-q8_0.gguf` | `Qwen/Qwen2.5-Coder-0.5B-Instruct` | `7fc06e065ca01ce0738d421e148a8d956638dea81e9581121ca6ffeb22d17a2c` | [download](https://github.com/allangstxra/llm-slm-e2e-test-generation/releases/download/v1.0-modelos/qwen2.5-coder-0.5b-cypress-ft-q8_0.gguf) |
 
-The fine-tuned files (≈1.3 GB in total) should be published outside git, as a GitHub release
-asset (up to 2 GB per file) or a Hugging Face model repository, and the links added in the
-Download column.
+The fine-tuned files (≈1.3 GB in total) are published as assets of the
+[v1.0-modelos release](https://github.com/allangstxra/llm-slm-e2e-test-generation/releases/tag/v1.0-modelos);
+the SHA-256 digests GitHub reports for them match the hashes above.
+
+```bash
+mkdir -p ~/models && cd ~/models
+gh release download v1.0-modelos --repo allangstxra/llm-slm-e2e-test-generation --pattern '*.gguf'
+shasum -a 256 *-cypress-ft-q8_0.gguf
+```
 
 ## Models accessed through APIs
 
