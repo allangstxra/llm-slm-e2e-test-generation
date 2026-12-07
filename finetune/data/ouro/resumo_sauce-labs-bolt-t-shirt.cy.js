@@ -1,0 +1,18 @@
+describe("A tela Checkout: Overview mostra o total de $17.27 para o produto 'Sauce Labs Bolt T-Shirt' (camiseta Bolt)", () => {
+  it("deve exibir o total do pedido", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-bolt-t-shirt").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#first-name").type("Carla")
+    cy.get("#last-name").type("Dias")
+    cy.get("#postal-code").type("01310-100")
+    cy.get("#continue").click()
+    cy.url().should("include", "/checkout-step-two.html")
+    cy.get(".inventory_item_name").should("contain", "Sauce Labs Bolt T-Shirt")
+    cy.get(".summary_total_label").should("contain", "Total: $17.27")
+  })
+})

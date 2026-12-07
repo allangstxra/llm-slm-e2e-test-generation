@@ -1,0 +1,28 @@
+describe("RF5: Permitir uma compra com sucesso", () => {
+  it("CA5.1: Exibe todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#login-button").click()
+    cy.get("#first-name").type("standard_user")
+    cy.get("#last-name").type("Silva")
+    cy.get("#postal-code").type("01001-000")
+    cy.get("#continue").click()
+    cy.get(".complete-header").should("contain", "Thank you for your order!")
+    cy.get("#back-to-products").click()
+  })
+  it("CA5.2: Exibe todos os produtos selecionados pelo cliente na tela de produtos", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#first-name").type("standard_user")
+    cy.get("#last-name").type("Silva")
+    cy.get("#continue").click()
+    cy.get(".complete-header").should("contain", "Thank you for your order!")
+    cy.get("#back-to-products").click()
+  })
+  it("CA5.3: Permitir que o usuário faça o checkout da compra", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#first-name").type("standard_user")
+    cy.get("#last-name").type("Silva")
+    cy.get("#continue").click()
+    cy.get(".complete-header").should("contain", "Thank you for your order!")
+    cy.get("#back-to-products").click()
+  })
+})

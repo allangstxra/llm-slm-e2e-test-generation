@@ -1,0 +1,15 @@
+describe("Continuar o checkout sem o CEP exibe 'Error: Postal Code is required'", () => {
+  it("deve exigir o CEP", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-bolt-t-shirt").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#first-name").type("Ana")
+    cy.get("#last-name").type("Lima")
+    cy.get("#continue").click()
+    cy.get(".error-message-container").should("contain", "Error: Postal Code is required")
+  })
+})

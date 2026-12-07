@@ -1,0 +1,2229 @@
+Starting qwen on port 8082
+##### 17:03 qwen (executions 1-3)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU5_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   681.2s | attempts 2 | final errors: 1
+
+=== RF1_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   32.0s | attempts 1 | final errors: 0
+
+=== RF2_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   37.9s | attempts 1 | final errors: 0
+
+=== RF3_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   37.5s | attempts 1 | final errors: 0
+
+=== RF4_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   38.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   706.6s | attempts 2 | final errors: 1
+
+### Cypress run of 30 specs (qwen/livre)...
+=== repair HU2_qwen_livre_exec1.cy.js: CA2: deve exibir mensagem de erro ao tentar logar com usuário válido e senha inválida: AssertionError: Timed out retryin
+[LLM v2] qwen / livre / attempt 2
+   74.0s | accepted: True
+=== repair HU3_qwen_livre_exec1.cy.js: CA3: deve exibir mensagem de erro quando o usuário inválido e senha válida são informados: AssertionError: Timed out ret
+[LLM v2] qwen / livre / attempt 2
+   69.5s | accepted: True
+=== repair HU4_qwen_livre_exec1.cy.js: CA4: deve exibir uma mensagem de erro ao realizar o login: AssertionError: Timed out retrying after 6000ms: Expected to 
+[LLM v2] qwen / livre / attempt 2
+   110.0s | accepted: False
+=== repair HU5_qwen_livre_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / livre / attempt 2
+   433.2s | accepted: True
+=== repair RF5_qwen_livre_exec1.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen / livre / attempt 2
+   522.7s | accepted: False
+=== repair HU3_qwen_livre_exec2.cy.js: CA3: deve exibir mensagem de erro quando o usuário inválido e senha válida: AssertionError: Timed out retrying after 600
+[LLM v2] qwen / livre / attempt 2
+   54.5s | accepted: True
+=== repair HU4_qwen_livre_exec2.cy.js: CA4: deve exibir uma mensagem de erro ao tentar logar com um usuário válido e senha válida: AssertionError: Timed out re
+[LLM v2] qwen / livre / attempt 2
+   82.7s | accepted: True
+=== repair HU5_qwen_livre_exec2.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen / livre / attempt 2
+   452.1s | accepted: False
+=== repair RF4_qwen_livre_exec2.cy.js: CA4: deve exibir mensagem de erro de usuário bloqueado: AssertionError: Timed out retrying after 6000ms: expected '<div.
+[LLM v2] qwen / livre / attempt 2
+   37.6s | accepted: True
+=== repair RF5_qwen_livre_exec2.cy.js: CA5.1: deve mostrar todos os produtos disponíveis na tela 'Products': AssertionError: Timed out retrying after 6000ms: e
+[LLM v2] qwen / livre / attempt 2
+   290.4s | accepted: True
+=== repair HU3_qwen_livre_exec3.cy.js: CA3: deve exibir mensagem de erro quando usuário inválido e senha válida: AssertionError: Timed out retrying after 6000m
+[LLM v2] qwen / livre / attempt 2
+   34.4s | accepted: True
+=== repair HU4_qwen_livre_exec3.cy.js: CA4: deve exibir mensagem de erro ao realizar o login: AssertionError: Timed out retrying after 6000ms: Expected to find
+[LLM v2] qwen / livre / attempt 2
+   53.6s | accepted: False
+=== repair HU5_qwen_livre_exec3.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen / livre / attempt 2
+   227.9s | accepted: False
+=== repair RF4_qwen_livre_exec3.cy.js: CA4: deve exibir mensagem de erro de usuário bloqueado: AssertionError: Timed out retrying after 6000ms: expected '<div.
+[LLM v2] qwen / livre / attempt 2
+   30.1s | accepted: True
+=== repair RF5_qwen_livre_exec3.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen / livre / attempt 2
+   240.5s | accepted: False
+
+=== HU1_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   43.5s | attempts 1 | final errors: 0
+
+=== HU2_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   28.6s | attempts 1 | final errors: 0
+
+=== HU3_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   27.4s | attempts 1 | final errors: 0
+
+=== HU4_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   25.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   104.8s | attempts 1 | final errors: 0
+
+=== RF1_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   36.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   38.1s | attempts 1 | final errors: 0
+
+=== RF3_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   35.5s | attempts 1 | final errors: 0
+
+=== RF4_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   27.6s | attempts 1 | final errors: 0
+
+=== RF5_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   167.8s | attempts 1 | final errors: 0
+
+=== HU1_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   24.6s | attempts 1 | final errors: 0
+
+=== HU2_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   28.0s | attempts 1 | final errors: 0
+
+=== HU3_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   26.7s | attempts 1 | final errors: 0
+
+=== HU4_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   26.2s | attempts 1 | final errors: 0
+
+=== HU5_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   65.5s | attempts 1 | final errors: 0
+
+=== RF1_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   24.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   27.5s | attempts 1 | final errors: 0
+
+=== RF3_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   28.2s | attempts 1 | final errors: 0
+
+=== RF4_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   26.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   112.2s | attempts 1 | final errors: 0
+
+=== HU1_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   29.7s | attempts 1 | final errors: 0
+
+=== HU2_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   30.0s | attempts 1 | final errors: 0
+
+=== HU3_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   37.6s | attempts 1 | final errors: 0
+
+=== HU4_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   27.7s | attempts 1 | final errors: 0
+
+=== HU5_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   77.3s | attempts 1 | final errors: 0
+
+=== RF1_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   24.5s | attempts 1 | final errors: 0
+
+=== RF2_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   37.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   29.5s | attempts 1 | final errors: 0
+
+=== RF4_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   27.0s | attempts 1 | final errors: 0
+
+=== RF5_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   118.3s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (qwen/estruturado)...
+=== repair HU1_qwen_estruturado_exec1.cy.js: CA1: deve realizar o login com sucesso: AssertionError: Timed out retrying after 6000ms: Expected to find element: `.err
+[LLM v2] qwen / estruturado / attempt 2
+   29.8s | accepted: True
+=== repair HU3_qwen_estruturado_exec1.cy.js: CA3: deve exibir mensagem de erro ao tentar realizar o login com uma senha válida: AssertionError: Timed out retrying af
+[LLM v2] qwen / estruturado / attempt 2
+   33.1s | accepted: True
+=== repair HU4_qwen_estruturado_exec1.cy.js: CA4: deve exibir mensagem de erro ao realizar o login: AssertionError: Timed out retrying after 6000ms: Expected to find
+[LLM v2] qwen / estruturado / attempt 2
+   37.5s | accepted: True
+=== repair HU5_qwen_estruturado_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / estruturado / attempt 2
+   89.8s | accepted: True
+=== repair RF5_qwen_estruturado_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / estruturado / attempt 2
+   112.2s | accepted: True
+=== repair HU1_qwen_estruturado_exec2.cy.js: CA1: deve realizar o login com usuário válido e senha válida: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] qwen / estruturado / attempt 2
+   57.7s | accepted: True
+=== repair HU3_qwen_estruturado_exec2.cy.js: CA3: deve exibir mensagem de erro ao tentar realizar o login: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] qwen / estruturado / attempt 2
+   67.4s | accepted: True
+=== repair HU4_qwen_estruturado_exec2.cy.js: CA4: deve exibir mensagem de erro ao realizar o login: AssertionError: Timed out retrying after 6000ms: Expected to find
+[LLM v2] qwen / estruturado / attempt 2
+   39.0s | accepted: True
+=== repair HU5_qwen_estruturado_exec2.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / estruturado / attempt 2
+   83.5s | accepted: True
+=== repair RF1_qwen_estruturado_exec2.cy.js: CA1: deve permitir login com nome de usuário válido: AssertionError: Timed out retrying after 6000ms: Expected to find e
+[LLM v2] qwen / estruturado / attempt 2
+   30.4s | accepted: True
+=== repair RF5_qwen_estruturado_exec2.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / estruturado / attempt 2
+   79.0s | accepted: True
+=== repair HU1_qwen_estruturado_exec3.cy.js: CA1: deve direcionar ao “Products” tela: AssertionError: Timed out retrying after 6000ms: expected 'https://www.saucedem
+[LLM v2] qwen / estruturado / attempt 2
+   64.4s | accepted: True
+=== repair HU4_qwen_estruturado_exec3.cy.js: CA4: deve exibir mensagem de erro ao tentar logar com usuário válido e senha válida: AssertionError: Timed out retrying 
+[LLM v2] qwen / estruturado / attempt 2
+   39.6s | accepted: True
+=== repair HU5_qwen_estruturado_exec3.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / estruturado / attempt 2
+   87.3s | accepted: True
+=== repair RF1_qwen_estruturado_exec3.cy.js: CA1: deve permitir login com nome de usuário válido: AssertionError: Timed out retrying after 6000ms: Expected to find e
+[LLM v2] qwen / estruturado / attempt 2
+   29.8s | accepted: True
+=== repair RF5_qwen_estruturado_exec3.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen / estruturado / attempt 2
+   71.6s | accepted: True
+Starting qwen-coder on port 8083
+##### 19:06 qwen-coder (executions 1-3)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   40.2s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   24.5s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   60.6s | attempts 2 | final errors: 1
+
+=== HU4_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   66.2s | attempts 2 | final errors: 1
+
+=== HU5_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   198.1s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   20.6s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   25.3s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   58.1s | attempts 2 | final errors: 2
+
+=== RF4_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   34.2s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   413.1s | attempts 2 | final errors: 1
+
+=== HU1_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   20.1s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   24.5s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   60.3s | attempts 2 | final errors: 1
+
+=== HU4_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   24.7s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   179.6s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   19.8s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   25.8s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   25.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   23.2s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   376.5s | attempts 2 | final errors: 1
+
+=== HU1_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+   21.0s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   56.9s | attempts 2 | final errors: 1
+
+=== HU3_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   76.7s | attempts 2 | final errors: 1
+
+=== HU4_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+   31.0s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   502.1s | attempts 2 | final errors: 2
+
+=== RF1_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+   21.6s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   65.7s | attempts 2 | final errors: 1
+
+=== RF3_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   64.8s | attempts 2 | final errors: 1
+
+=== RF4_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   67.1s | attempts 2 | final errors: 1
+
+=== RF5_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+   241.3s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (qwen-coder/livre)...
+=== repair HU1_qwen-coder_livre_exec1.cy.js: CA1: deve realizar o login informando o meu usuário válido e senha válida na tela de login: AssertionError: Timed out re
+[LLM v2] qwen-coder / livre / attempt 2
+   25.3s | accepted: True
+=== repair HU3_qwen-coder_livre_exec1.cy.js: CA3: deve visualizar uma mensagem de erro ao realizar o login inválido: AssertionError: Timed out retrying after 6000ms:
+[LLM v2] qwen-coder / livre / attempt 2
+   60.9s | accepted: False
+=== repair HU4_qwen-coder_livre_exec1.cy.js: CA4: deve visualizar uma mensagem de erro ao realizar o login: AssertionError: Timed out retrying after 6000ms: Expected
+[LLM v2] qwen-coder / livre / attempt 2
+   245.5s | accepted: False
+=== repair HU5_qwen-coder_livre_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / livre / attempt 2
+   232.2s | accepted: True
+=== repair RF2_qwen-coder_livre_exec1.cy.js: CA2: deve exibir mensagem de erro de credenciais inválidas: AssertionError: Timed out retrying after 6000ms: expected 'h
+[LLM v2] qwen-coder / livre / attempt 2
+   31.8s | accepted: True
+=== repair RF3_qwen-coder_livre_exec1.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen-coder / livre / attempt 2
+   35.7s | accepted: False
+=== repair RF5_qwen-coder_livre_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / livre / attempt 2
+   260.6s | accepted: False
+=== repair HU1_qwen-coder_livre_exec2.cy.js: CA1: deve realizar o login com sucesso e irá direcionar o usuário para a tela ‘Products’: AssertionError: Timed out retr
+[LLM v2] qwen-coder / livre / attempt 2
+   40.0s | accepted: True
+=== repair HU3_qwen-coder_livre_exec2.cy.js: CA3: deve visualizar uma mensagem de erro ao realizar o login inválido: AssertionError: Timed out retrying after 6000ms:
+[LLM v2] qwen-coder / livre / attempt 2
+   198.1s | accepted: False
+=== repair HU5_qwen-coder_livre_exec2.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / livre / attempt 2
+   325.2s | accepted: True
+=== repair RF2_qwen-coder_livre_exec2.cy.js: CA2: deve exibir erro para não informar um nome de usuário válido: AssertionError: Timed out retrying after 6000ms: expe
+[LLM v2] qwen-coder / livre / attempt 2
+   44.7s | accepted: True
+=== repair RF5_qwen-coder_livre_exec2.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / livre / attempt 2
+   274.4s | accepted: False
+=== repair HU2_qwen-coder_livre_exec3.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen-coder / livre / attempt 2
+   112.4s | accepted: False
+=== repair HU3_qwen-coder_livre_exec3.cy.js: CA3: deve visualizar uma mensagem de erro ao realizar o login inválido: AssertionError: Timed out retrying after 6000ms:
+[LLM v2] qwen-coder / livre / attempt 2
+   80.7s | accepted: False
+=== repair HU5_qwen-coder_livre_exec3.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen-coder / livre / attempt 2
+   472.7s | accepted: False
+=== repair RF2_qwen-coder_livre_exec3.cy.js: CA9: deve sair do sistema e exibir a tela de login: AssertionError: Timed out retrying after 6000ms: Expected to find el
+[LLM v2] qwen-coder / livre / attempt 2
+   136.5s | accepted: False
+=== repair RF3_qwen-coder_livre_exec3.cy.js: CA8: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: expected 
+[LLM v2] qwen-coder / livre / attempt 2
+   58.5s | accepted: False
+=== repair RF5_qwen-coder_livre_exec3.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / livre / attempt 2
+   423.6s | accepted: True
+
+=== HU1_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   55.0s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   40.6s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   39.9s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   38.3s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   53.9s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   31.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   31.5s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   69.3s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   34.3s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   18.8s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   37.7s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   28.1s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   27.5s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   101.4s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   21.8s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   25.9s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.9s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   33.5s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   21.4s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   36.9s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   31.0s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   31.5s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   38.0s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   19.2s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.1s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.7s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   17.2s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   75.8s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (qwen-coder/estruturado)...
+=== repair HU5_qwen-coder_estruturado_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / estruturado / attempt 2
+   37.0s | accepted: True
+=== repair RF1_qwen-coder_estruturado_exec1.cy.js: CA1: deve direcionar o usuário para a tela 'Products': AssertionError: Timed out retrying after 6000ms: Expected to find
+[LLM v2] qwen-coder / estruturado / attempt 2
+   25.1s | accepted: True
+=== repair RF4_qwen-coder_estruturado_exec1.cy.js: CA4: deve exibir mensagem de erro de usuário bloqueado: AssertionError: Timed out retrying after 6000ms: Expected to fin
+[LLM v2] qwen-coder / estruturado / attempt 2
+   80.0s | accepted: True
+=== repair RF5_qwen-coder_estruturado_exec1.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / estruturado / attempt 2
+   39.7s | accepted: True
+=== repair HU5_qwen-coder_estruturado_exec2.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / estruturado / attempt 2
+   118.0s | accepted: True
+=== repair RF1_qwen-coder_estruturado_exec2.cy.js: CA1: deve efetuar o login com sucesso e irá direcionar o usuário para a tela ‘Products ’: AssertionError: Timed out retr
+[LLM v2] qwen-coder / estruturado / attempt 2
+   27.2s | accepted: True
+=== repair RF5_qwen-coder_estruturado_exec2.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / estruturado / attempt 2
+   36.7s | accepted: True
+=== repair HU5_qwen-coder_estruturado_exec3.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / estruturado / attempt 2
+   37.1s | accepted: True
+=== repair RF1_qwen-coder_estruturado_exec3.cy.js: CA1: deve efetuar o login com sucesso: AssertionError: Timed out retrying after 6000ms: Expected to find element: `#logi
+[LLM v2] qwen-coder / estruturado / attempt 2
+   24.2s | accepted: True
+=== repair RF5_qwen-coder_estruturado_exec3.cy.js: CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar: AssertionE
+[LLM v2] qwen-coder / estruturado / attempt 2
+   47.0s | accepted: True
+##### 21:23 fine-tuned models: qwen-coder-ft
+qwen-ft
+Starting qwen-coder-ft on port 8086
+##### 21:23 qwen-coder-ft (executions 1-1)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   17.2s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   22.7s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   21.0s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   23.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   156.8s | attempts 2 | final errors: 1
+
+=== RF1_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   14.7s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   17.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   17.6s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   15.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-ft_livre_exec1
+[LLM v2] qwen-coder-ft / livre / attempt 1
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   328.3s | attempts 2 | final errors: 1
+
+### Cypress run of 10 specs (qwen-coder-ft/livre)...
+=== repair HU2_qwen-coder-ft_livre_exec1.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   23.3s | accepted: True
+=== repair HU4_qwen-coder-ft_livre_exec1.cy.js: CA4: deve apresentar a mensagem "Epic sadface: Sorry, this user has been locked out" quando o usuário for bloqueado e te
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   27.6s | accepted: True
+=== repair HU5_qwen-coder-ft_livre_exec1.cy.js: CA5.1: deve exibir todas as mochilas selecionadas no carrinho ao finalizar o checkout.: AssertionError: Timed out retryi
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   34.4s | accepted: False
+=== repair RF2_qwen-coder-ft_livre_exec1.cy.js: CA2: deve mostrar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar logar
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   21.2s | accepted: True
+=== repair RF3_qwen-coder-ft_livre_exec1.cy.js: CA3: deve apresentar a mensagem "Epic sadface: Username and password do not match any user in this service" quando o nom
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   20.0s | accepted: True
+=== repair RF4_qwen-coder-ft_livre_exec1.cy.js: CA4: deve impedir que o login ocorra se o usuário estiver bloqueado e tiver uma senha válida.: AssertionError: Timed out
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   19.8s | accepted: True
+=== repair RF5_qwen-coder-ft_livre_exec1.cy.js: CA5.1: deve listar todas as mochilas disponíveis na tela de produtos ao logar com o usuário válido.: AssertionError: Tim
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   36.4s | accepted: False
+
+=== HU1_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   18.5s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   22.1s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   21.6s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   22.4s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   65.4s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   15.1s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   20.8s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   18.5s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   17.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-ft_estruturado_exec1
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   52.4s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-coder-ft/estruturado)...
+=== repair HU5_qwen-coder-ft_estruturado_exec1.cy.js: CA5.1: deve listar todas as produtos disponíveis ao logar com sucesso na tela de produtos.: AssertionError: Timed out re
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   89.7s | accepted: True
+=== repair RF3_qwen-coder-ft_estruturado_exec1.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   22.1s | accepted: True
+=== repair RF4_qwen-coder-ft_estruturado_exec1.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com o nome de usuár
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   21.7s | accepted: True
+=== repair RF5_qwen-coder-ft_estruturado_exec1.cy.js: CA5.1: deve listar todas as mochilas disponíveis ao logar com sucesso.: AssertionError: Timed out retrying after 6000ms:
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   47.9s | accepted: True
+Starting qwen-ft on port 8085
+##### 21:49 qwen-ft (executions 1-1)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   22.1s | attempts 1 | final errors: 0
+
+=== HU2_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   21.0s | attempts 1 | final errors: 0
+
+=== HU3_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   20.1s | attempts 1 | final errors: 0
+
+=== HU4_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   20.8s | attempts 1 | final errors: 0
+
+=== HU5_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   151.3s | attempts 1 | final errors: 0
+
+=== RF1_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   17.2s | attempts 1 | final errors: 0
+
+=== RF3_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   18.7s | attempts 1 | final errors: 0
+
+=== RF4_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   18.1s | attempts 1 | final errors: 0
+
+=== RF5_qwen-ft_livre_exec1
+[LLM v2] qwen-ft / livre / attempt 1
+   24.6s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-ft/livre)...
+=== repair HU2_qwen-ft_livre_exec1.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   28.1s | accepted: True
+=== repair HU3_qwen-ft_livre_exec1.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   21.9s | accepted: True
+=== repair HU5_qwen-ft_livre_exec1.cy.js: CA5.1: deve mostrar todos os produtos na tela "Products" ao logar com sucesso.: AssertionError: Timed out retrying after
+[LLM v2] qwen-ft / livre / attempt 2
+   187.9s | accepted: True
+=== repair RF2_qwen-ft_livre_exec1.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   26.1s | accepted: True
+=== repair RF3_qwen-ft_livre_exec1.cy.js: CA3: deve apresentar a mensagem "Epic sadface: Username and password do not match any user in this service" ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   23.2s | accepted: True
+=== repair RF4_qwen-ft_livre_exec1.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com um nome de usuá
+[LLM v2] qwen-ft / livre / attempt 2
+   19.3s | accepted: True
+=== repair RF5_qwen-ft_livre_exec1.cy.js: CA5.2: deve listar todos os produtos disponíveis na tela "Products".: AssertionError: Timed out retrying after 6000ms: e
+[LLM v2] qwen-ft / livre / attempt 2
+   22.7s | accepted: True
+
+=== HU1_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.4s | attempts 1 | final errors: 0
+
+=== HU2_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   24.6s | attempts 1 | final errors: 0
+
+=== HU3_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   20.1s | attempts 1 | final errors: 0
+
+=== HU4_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   29.3s | attempts 1 | final errors: 0
+
+=== RF1_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   15.7s | attempts 1 | final errors: 0
+
+=== RF2_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   18.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   18.2s | attempts 1 | final errors: 0
+
+=== RF5_qwen-ft_estruturado_exec1
+[LLM v2] qwen-ft / estruturado / attempt 1
+   24.9s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-ft/estruturado)...
+=== repair HU3_qwen-ft_estruturado_exec1.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   24.4s | accepted: True
+=== repair HU4_qwen-ft_estruturado_exec1.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com credenciais inc
+[LLM v2] qwen-ft / estruturado / attempt 2
+   23.2s | accepted: True
+=== repair HU5_qwen-ft_estruturado_exec1.cy.js: CA5.1: deve mostrar todos os produtos disponíveis no “Products” página após logar.: AssertionError: Timed out retrying a
+[LLM v2] qwen-ft / estruturado / attempt 2
+   34.6s | accepted: True
+=== repair RF2_qwen-ft_estruturado_exec1.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   21.5s | accepted: True
+=== repair RF3_qwen-ft_estruturado_exec1.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   21.0s | accepted: True
+=== repair RF4_qwen-ft_estruturado_exec1.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com nome de usuário
+[LLM v2] qwen-ft / estruturado / attempt 2
+   23.9s | accepted: True
+=== repair RF5_qwen-ft_estruturado_exec1.cy.js: CA5.1: deve listar todos os produtos disponíveis na tela "Products" após o login.: AssertionError: Timed out retrying af
+[LLM v2] qwen-ft / estruturado / attempt 2
+   25.7s | accepted: True
+##### 22:10 partial evaluation
+Cypress: specs 1-40 of 426...
+Cypress: specs 41-80 of 426...
+Cypress: specs 81-120 of 426...
+Cypress: specs 121-160 of 426...
+Cypress: specs 161-200 of 426...
+Cypress: specs 201-240 of 426...
+Cypress: specs 241-280 of 426...
+Cypress: specs 281-320 of 426...
+Cypress: specs 321-360 of 426...
+Cypress: specs 361-400 of 426...
+Cypress: specs 401-426 of 426...
+
+versão/modelo/modo                       n   cypress   sintaxe    recall fora_mapa copia_exemplo   oraculo  executou   correto
+v1/gemma/livre                          30      0.00      0.50      0.00      0.00      0.00      0.00      0.00      0.00
+v1/llama/livre                          30      1.00      1.00      0.25      4.97      0.00      0.40      0.83      0.00
+v1/openai/livre                         30      1.00      1.00      0.65      3.33      0.00      0.40      0.90      0.17
+v1/qwen/livre                           30      0.10      0.67      0.08      1.37      0.00      0.30      0.00      0.00
+v2/gemma/estruturado                    30      1.00      1.00      0.79      0.00      0.23      0.07      0.13      0.00
+v2/gemma/livre                          30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v2/openai/estruturado                   30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v2/openai/livre                         30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v2/qwen/estruturado                     30      1.00      1.00      0.93      0.00      0.13      0.73      0.07      0.07
+v2/qwen/livre                           30      1.00      0.87      0.92      0.00      0.20      0.77      0.37      0.37
+v2/qwen-coder/estruturado               30      1.00      1.00      0.85      0.00      0.00      0.53      0.33      0.27
+v2/qwen-coder/livre                     30      1.00      0.77      0.88      0.77      0.30      0.50      0.27      0.13
+v3/openai/estruturado                   30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3/openai/livre                         30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3/qwen/estruturado                     30      1.00      1.00      0.88      0.00      0.00      0.77      0.57      0.47
+v3/qwen/livre                           30      1.00      0.87      0.92      0.00      0.20      0.77      0.53      0.53
+v3/qwen-coder/estruturado               30      1.00      1.00      0.86      0.00      0.00      0.57      0.63      0.53
+v3/qwen-coder/livre                     30      1.00      0.90      0.88      0.53      0.13      0.70      0.40      0.37
+v3/qwen-coder-ft/estruturado            10      1.00      1.00      0.86      0.00      0.00      0.80      0.50      0.40
+v3/qwen-coder-ft/livre                  10      1.00      1.00      0.81      0.30      0.00      0.60      0.30      0.30
+v3/qwen-ft/estruturado                  10      1.00      1.00      0.70      0.00      0.00      0.70      0.30      0.30
+v3/qwen-ft/livre                        10      1.00      1.00      0.76      0.00      0.00      0.40      0.30      0.30
+v3-pre/openai/estruturado               30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3-pre/openai/livre                     30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3-pre/qwen/estruturado                 30      1.00      1.00      0.91      0.00      0.00      0.87      0.47      0.47
+v3-pre/qwen/livre                       30      1.00      0.87      0.93      0.00      0.20      0.77      0.50      0.50
+v3-pre/qwen-coder/estruturado           30      1.00      1.00      0.86      0.00      0.00      0.57      0.67      0.53
+v3-pre/qwen-coder/livre                 30      1.00      0.90      0.88      0.53      0.13      0.73      0.40      0.37
+v3-pre/qwen-coder-ft/estruturado        10      1.00      1.00      0.93      0.00      0.00      0.80      0.50      0.40
+v3-pre/qwen-coder-ft/livre              10      1.00      1.00      0.83      0.30      0.00      0.70      0.30      0.30
+v3-pre/qwen-ft/estruturado              10      1.00      1.00      0.73      0.00      0.00      0.80      0.30      0.30
+v3-pre/qwen-ft/livre                    10      1.00      1.00      0.81      0.00      0.00      0.60      0.30      0.30
+Starting gemma on port 8081
+##### 23:18 gemma (executions 1-3)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   64.2s | attempts 2 | final errors: 1
+
+=== HU2_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   71.9s | attempts 2 | final errors: 1
+
+=== HU3_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   72.6s | attempts 2 | final errors: 1
+
+=== HU4_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   57.9s | attempts 2 | final errors: 1
+
+=== HU5_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   66.5s | attempts 2 | final errors: 1
+
+=== RF1_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.2s | attempts 2 | final errors: 1
+
+=== RF2_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.9s | attempts 2 | final errors: 1
+
+=== RF3_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.3s | attempts 2 | final errors: 1
+
+=== RF4_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.7s | attempts 2 | final errors: 1
+
+=== RF5_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   65.6s | attempts 2 | final errors: 1
+
+=== HU1_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.4s | attempts 2 | final errors: 1
+
+=== HU2_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.5s | attempts 2 | final errors: 1
+
+=== HU3_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   58.1s | attempts 2 | final errors: 1
+
+=== HU4_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   58.5s | attempts 2 | final errors: 1
+
+=== HU5_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   60.6s | attempts 2 | final errors: 1
+
+=== RF1_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.8s | attempts 2 | final errors: 1
+
+=== RF2_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.5s | attempts 2 | final errors: 1
+
+=== RF3_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.1s | attempts 2 | final errors: 1
+
+=== RF4_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.3s | attempts 2 | final errors: 1
+
+=== RF5_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   58.4s | attempts 2 | final errors: 1
+
+=== HU1_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.3s | attempts 2 | final errors: 1
+
+=== HU2_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.6s | attempts 2 | final errors: 1
+
+=== HU3_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.7s | attempts 2 | final errors: 1
+
+=== HU4_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.6s | attempts 2 | final errors: 1
+
+=== HU5_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   58.3s | attempts 2 | final errors: 1
+
+=== RF1_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.3s | attempts 2 | final errors: 1
+
+=== RF2_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.9s | attempts 2 | final errors: 1
+
+=== RF3_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   51.2s | attempts 2 | final errors: 1
+
+=== RF4_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.5s | attempts 2 | final errors: 1
+
+=== RF5_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   60.5s | attempts 2 | final errors: 1
+
+### Cypress run of 30 specs (gemma/livre)...
+
+=== HU1_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   33.9s | attempts 1 | final errors: 0
+
+=== HU2_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   17.5s | attempts 1 | final errors: 0
+
+=== HU3_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   18.1s | attempts 1 | final errors: 0
+
+=== HU4_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   17.1s | attempts 1 | final errors: 0
+
+=== HU5_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   52.8s | attempts 1 | final errors: 0
+
+=== RF1_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   18.8s | attempts 1 | final errors: 0
+
+=== RF2_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   16.9s | attempts 1 | final errors: 0
+
+=== RF3_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   15.7s | attempts 1 | final errors: 0
+
+=== RF4_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   14.5s | attempts 1 | final errors: 0
+
+=== RF5_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   56.4s | attempts 1 | final errors: 0
+
+=== HU1_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   19.9s | attempts 1 | final errors: 0
+
+=== HU2_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   16.7s | attempts 1 | final errors: 0
+
+=== HU3_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   18.0s | attempts 1 | final errors: 0
+
+=== HU4_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   16.0s | attempts 1 | final errors: 0
+
+=== HU5_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   44.0s | attempts 1 | final errors: 0
+
+=== RF1_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   13.6s | attempts 1 | final errors: 0
+
+=== RF2_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   17.2s | attempts 1 | final errors: 0
+
+=== RF3_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   14.7s | attempts 1 | final errors: 0
+
+=== RF4_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   17.3s | attempts 1 | final errors: 0
+
+=== RF5_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   35.9s | attempts 1 | final errors: 0
+
+=== HU1_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   20.3s | attempts 1 | final errors: 0
+
+=== HU2_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   16.7s | attempts 1 | final errors: 0
+
+=== HU3_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   17.8s | attempts 1 | final errors: 0
+
+=== HU4_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   16.5s | attempts 1 | final errors: 0
+
+=== HU5_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   55.1s | attempts 1 | final errors: 0
+
+=== RF1_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   13.1s | attempts 1 | final errors: 0
+
+=== RF2_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   16.8s | attempts 1 | final errors: 0
+
+=== RF3_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   14.4s | attempts 1 | final errors: 0
+
+=== RF4_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   14.5s | attempts 1 | final errors: 0
+
+=== RF5_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   35.5s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (gemma/estruturado)...
+=== repair HU1_gemma_estruturado_exec1.cy.js: CA1: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   24.7s | accepted: True
+=== repair HU2_gemma_estruturado_exec1.cy.js: CA2: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: expected 
+[LLM v2] gemma / estruturado / attempt 2
+   21.4s | accepted: True
+=== repair HU3_gemma_estruturado_exec1.cy.js: CA3: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.9s | accepted: True
+=== repair HU4_gemma_estruturado_exec1.cy.js: CA8: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   21.1s | accepted: True
+=== repair RF1_gemma_estruturado_exec1.cy.js: CA1: should display error message when username and password do not match any user in this service: AssertionError: Time
+[LLM v2] gemma / estruturado / attempt 2
+   25.6s | accepted: True
+=== repair RF2_gemma_estruturado_exec1.cy.js: CA2: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.5s | accepted: True
+=== repair RF3_gemma_estruturado_exec1.cy.js: CA3: deve exibir erro quando o usuário não fornece um nome de usuário válido e uma senha válida: AssertionError: Timed o
+[LLM v2] gemma / estruturado / attempt 2
+   19.7s | accepted: True
+=== repair RF4_gemma_estruturado_exec1.cy.js: CA4: deve exibir erro quando o usuário não informa um nome de usuário bloqueado e uma senha válida na tela de login: Ass
+[LLM v2] gemma / estruturado / attempt 2
+   19.3s | accepted: True
+=== repair RF5_gemma_estruturado_exec1.cy.js: CA5.1: Após realizar o login no sistema com sucesso, conforme RF, o sistema deverá exibir, na tela “Products”, todos os 
+[LLM v2] gemma / estruturado / attempt 2
+   58.2s | accepted: True
+=== repair HU1_gemma_estruturado_exec2.cy.js: CA1: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   24.2s | accepted: True
+=== repair HU2_gemma_estruturado_exec2.cy.js: CA2: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.5s | accepted: True
+=== repair HU3_gemma_estruturado_exec2.cy.js: CA3: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.5s | accepted: True
+=== repair HU4_gemma_estruturado_exec2.cy.js: CA8: deve exibir erro quando o primeiro nome não é informado: CypressError: Timed out retrying after 6050ms: `cy.click()
+[LLM v2] gemma / estruturado / attempt 2
+   21.2s | accepted: True
+=== repair RF1_gemma_estruturado_exec2.cy.js: CA1: deve exibir erro quando o usuário não fornece um nome de usuário válido e uma senha válida: AssertionError: Timed o
+[LLM v2] gemma / estruturado / attempt 2
+   18.7s | accepted: True
+=== repair RF2_gemma_estruturado_exec2.cy.js: CA2: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.3s | accepted: True
+=== repair RF3_gemma_estruturado_exec2.cy.js: CA3: deve exibir erro quando o usuário não fornece um nome de usuário válido e uma senha válida: AssertionError: Timed o
+[LLM v2] gemma / estruturado / attempt 2
+   18.8s | accepted: True
+=== repair RF4_gemma_estruturado_exec2.cy.js: CA4: deve exibir mensagem de erro de usuário bloqueado: AssertionError: Timed out retrying after 6000ms: expected 'https
+[LLM v2] gemma / estruturado / attempt 2
+   20.9s | accepted: True
+=== repair RF5_gemma_estruturado_exec2.cy.js: CA5.1: AssertionError: Timed out retrying after 6000ms: Expected to find element: `#first-name`, but never found it.
+[LLM v2] gemma / estruturado / attempt 2
+   38.5s | accepted: True
+=== repair HU1_gemma_estruturado_exec3.cy.js: CA1: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   25.6s | accepted: True
+=== repair HU2_gemma_estruturado_exec3.cy.js: CA8: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.6s | accepted: True
+=== repair HU3_gemma_estruturado_exec3.cy.js: CA3: deve exibir erro quando o primeiro nome não é informado: CypressError: Timed out retrying after 6050ms: `cy.click()
+[LLM v2] gemma / estruturado / attempt 2
+   20.6s | accepted: True
+=== repair HU4_gemma_estruturado_exec3.cy.js: CA8: deve exibir erro quando o primeiro nome não é informado: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] gemma / estruturado / attempt 2
+   20.4s | accepted: True
+=== repair RF1_gemma_estruturado_exec3.cy.js: CA1: should display error message when username and password do not match: AssertionError: Timed out retrying after 6000
+[LLM v2] gemma / estruturado / attempt 2
+   17.0s | accepted: True
+=== repair RF2_gemma_estruturado_exec3.cy.js: CA2: deve exibir erro quando o primeiro nome não é informado: CypressError: Timed out retrying after 6050ms: `cy.click()
+[LLM v2] gemma / estruturado / attempt 2
+   19.6s | accepted: True
+=== repair RF3_gemma_estruturado_exec3.cy.js: CA3: deve exibir erro quando o usuário não fornece um nome de usuário válido e uma senha válida: AssertionError: Timed o
+[LLM v2] gemma / estruturado / attempt 2
+   18.1s | accepted: True
+=== repair RF4_gemma_estruturado_exec3.cy.js: CA4: deve exibir erro quando o usuário não informa um nome de usuário bloqueado e uma senha válida na tela de login: Ass
+[LLM v2] gemma / estruturado / attempt 2
+   18.7s | accepted: True
+=== repair RF5_gemma_estruturado_exec3.cy.js: CA5.1: AssertionError: Timed out retrying after 6000ms: Expected to find element: `#first-name`, but never found it.
+[LLM v2] gemma / estruturado / attempt 2
+   38.5s | accepted: True
+Starting qwen-coder-ft on port 8086
+##### 00:18 qwen-coder-ft (executions 1-3)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   18.0s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   37.1s | attempts 2 | final errors: 0
+
+=== HU3_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   22.8s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   19.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   299.0s | attempts 2 | final errors: 1
+
+=== RF1_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   17.9s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   17.8s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   16.0s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-ft_livre_exec2
+[LLM v2] qwen-coder-ft / livre / attempt 1
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   186.6s | attempts 2 | final errors: 1
+
+=== HU1_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   15.2s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   18.5s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   22.3s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   21.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   117.9s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   15.0s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   17.5s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   18.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+   18.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-ft_livre_exec3
+[LLM v2] qwen-coder-ft / livre / attempt 1
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   167.5s | attempts 2 | final errors: 1
+
+### Cypress run of 20 specs (qwen-coder-ft/livre)...
+=== repair HU2_qwen-coder-ft_livre_exec2.cy.js: CA3: deve mostrar a mensagem ‘Epic sadface: Password is incorrect’ ao tentar logar com a senha incorreta: AssertionError
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   22.6s | accepted: True
+=== repair HU3_qwen-coder-ft_livre_exec2.cy.js: CA3: deve apresentar a mensagem "Epic sadface: Username and password do not match any user in this service" ao tentar lo
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   27.8s | accepted: True
+=== repair HU4_qwen-coder-ft_livre_exec2.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com usuário bloquea
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   22.9s | accepted: True
+=== repair HU5_qwen-coder-ft_livre_exec2.cy.js: CA5.1: deve listar todos os produtos disponíveis na tela "Products" após logar.: AssertionError: Timed out retrying afte
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   38.7s | accepted: False
+=== repair RF2_qwen-coder-ft_livre_exec2.cy.js: CA2: deve exibir a mensagem "Epic sadface: Username and password do not match any user in this service" quando o usuário
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   22.8s | accepted: True
+=== repair RF3_qwen-coder-ft_livre_exec2.cy.js: CA3: deve mostrar a mensagem "Epic sadface: Username and password do not match any user in this service" ao tentar logar
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   22.5s | accepted: True
+=== repair RF4_qwen-coder-ft_livre_exec2.cy.js: CA4: deve impedir que os usuários loguem com o nome de usuário bloqueado e senha válida.: AssertionError: Timed out retr
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   19.5s | accepted: True
+=== repair RF5_qwen-coder-ft_livre_exec2.cy.js: CA5.6: deve exibir o nome "Sauce Labs Backpack" na tela "Your Information" após o checkout.: AssertionError: Timed out r
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   28.7s | accepted: False
+=== repair HU2_qwen-coder-ft_livre_exec3.cy.js: CA2: deve apresentar a mensagem "Epic sadface: Password is incorrect" quando o usuário tenta logar com a senha incorreta
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   21.9s | accepted: True
+=== repair HU3_qwen-coder-ft_livre_exec3.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   23.4s | accepted: True
+=== repair HU4_qwen-coder-ft_livre_exec3.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com o usuário bloqu
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   27.7s | accepted: True
+=== repair HU5_qwen-coder-ft_livre_exec3.cy.js: CA5.4: deve exibir a mensagem "Thank you for your order!" ao finalizar a compra.: AssertionError: Timed out retrying aft
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   41.4s | accepted: False
+=== repair RF2_qwen-coder-ft_livre_exec3.cy.js: CA2: deve exibir a mensagem "Epic sadface: Username and password do not match any user in this service" ao tentar logar 
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   22.6s | accepted: True
+=== repair RF3_qwen-coder-ft_livre_exec3.cy.js: CA3: deve mostrar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar logar
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   24.3s | accepted: True
+=== repair RF4_qwen-coder-ft_livre_exec3.cy.js: CA4: deve impedir que o login seja realizado com um nome de usuário bloqueado e senha válida.: AssertionError: Timed out
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   19.8s | accepted: True
+=== repair RF5_qwen-coder-ft_livre_exec3.cy.js: CA5.1: deve listar todas as mochilas do usuário ao finalizar a compra.: AssertionError: Timed out retrying after 6000ms:
+[LLM v2] qwen-coder-ft / livre / attempt 2
+   29.2s | accepted: False
+
+=== HU1_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   17.9s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   22.4s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   22.1s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   24.1s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   67.6s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   15.5s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   20.9s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   18.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   17.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-ft_estruturado_exec2
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   52.8s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   15.4s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   21.2s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   21.6s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   20.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   40.4s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   20.6s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   18.3s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   17.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-ft_estruturado_exec3
+[LLM v2] qwen-coder-ft / estruturado / attempt 1
+   52.5s | attempts 1 | final errors: 0
+
+### Cypress run of 20 specs (qwen-coder-ft/estruturado)...
+=== repair HU5_qwen-coder-ft_estruturado_exec2.cy.js: CA5.1: deve listar todos os produtos disponíveis ao logar com sucesso na tela de produtos.: AssertionError: Timed out re
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   97.6s | accepted: True
+=== repair RF1_qwen-coder-ft_estruturado_exec2.cy.js: CA1: deve exibir a tela "Products" após o login com os dados corretos.: AssertionError: Timed out retrying after 6000ms:
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   18.0s | accepted: True
+=== repair RF3_qwen-coder-ft_estruturado_exec2.cy.js: CA3: deve apresentar a mensagem "Epic sadface: Username and password do not match any user in this service" ao tentar lo
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   22.0s | accepted: True
+=== repair RF4_qwen-coder-ft_estruturado_exec2.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com o nome de usuár
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   22.2s | accepted: True
+=== repair RF5_qwen-coder-ft_estruturado_exec2.cy.js: CA5.1: deve listar todos os produtos disponíveis na tela "Products" ao logar com sucesso.: AssertionError: Timed out ret
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   69.2s | accepted: True
+=== repair HU1_qwen-coder-ft_estruturado_exec3.cy.js: CA1: deve exibir a tela de produtos após o login com os dados corretos.: AssertionError: Timed out retrying after 6000ms
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   19.6s | accepted: True
+=== repair HU5_qwen-coder-ft_estruturado_exec3.cy.js: CA5.1: deve listar todos os produtos disponíveis na tela de produtos ao logar.: AssertionError: Timed out retrying after
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   38.5s | accepted: True
+=== repair RF3_qwen-coder-ft_estruturado_exec3.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   22.1s | accepted: True
+=== repair RF4_qwen-coder-ft_estruturado_exec3.cy.js: CA4: deve apresentar a mensagem "Epic sadface: Sorry, this user has been locked out" ao tentar logar com o nome de usuár
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   25.6s | accepted: True
+=== repair RF5_qwen-coder-ft_estruturado_exec3.cy.js: CA5.1: deve listar todos os produtos disponíveis na tela "Products" ao logar com sucesso.: AssertionError: Timed out ret
+[LLM v2] qwen-coder-ft / estruturado / attempt 2
+   71.4s | accepted: True
+Starting qwen-ft on port 8085
+##### 01:06 qwen-ft (executions 1-3)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   18.5s | attempts 1 | final errors: 0
+
+=== HU2_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   19.8s | attempts 1 | final errors: 0
+
+=== HU3_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   19.7s | attempts 1 | final errors: 0
+
+=== HU4_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   19.3s | attempts 1 | final errors: 0
+
+=== HU5_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   136.2s | attempts 1 | final errors: 0
+
+=== RF1_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   17.4s | attempts 1 | final errors: 0
+
+=== RF3_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   19.1s | attempts 1 | final errors: 0
+
+=== RF4_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   17.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-ft_livre_exec2
+[LLM v2] qwen-ft / livre / attempt 1
+   24.1s | attempts 1 | final errors: 0
+
+=== HU1_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== HU2_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   18.4s | attempts 1 | final errors: 0
+
+=== HU3_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   19.0s | attempts 1 | final errors: 0
+
+=== HU4_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   19.5s | attempts 1 | final errors: 0
+
+=== HU5_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   125.0s | attempts 1 | final errors: 0
+
+=== RF1_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   15.5s | attempts 1 | final errors: 0
+
+=== RF2_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   17.8s | attempts 1 | final errors: 0
+
+=== RF3_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   19.7s | attempts 1 | final errors: 0
+
+=== RF4_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   17.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen-ft_livre_exec3
+[LLM v2] qwen-ft / livre / attempt 1
+   43.2s | attempts 1 | final errors: 0
+
+### Cypress run of 20 specs (qwen-ft/livre)...
+=== repair HU2_qwen-ft_livre_exec2.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   23.5s | accepted: True
+=== repair HU3_qwen-ft_livre_exec2.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   21.8s | accepted: True
+=== repair HU4_qwen-ft_livre_exec2.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com credenciais inc
+[LLM v2] qwen-ft / livre / attempt 2
+   22.6s | accepted: True
+=== repair HU5_qwen-ft_livre_exec2.cy.js: CA5.1: deve listar todos os produtos na tela "Products" ao logar com sucesso.: AssertionError: Timed out retrying after 
+[LLM v2] qwen-ft / livre / attempt 2
+   185.4s | accepted: True
+=== repair RF3_qwen-ft_livre_exec2.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   22.3s | accepted: True
+=== repair RF4_qwen-ft_livre_exec2.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com um nome de usuá
+[LLM v2] qwen-ft / livre / attempt 2
+   21.1s | accepted: True
+=== repair RF5_qwen-ft_livre_exec2.cy.js: CA5.2: deve mostrar todos os produtos disponíveis no "Products" página após logar.: AssertionError: Timed out retrying a
+[LLM v2] qwen-ft / livre / attempt 2
+   26.8s | accepted: True
+=== repair HU2_qwen-ft_livre_exec3.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   22.8s | accepted: True
+=== repair HU3_qwen-ft_livre_exec3.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   21.7s | accepted: True
+=== repair HU5_qwen-ft_livre_exec3.cy.js: CA5.2: deve listar todos os produtos na tela "Your Cart" após a compra.: AssertionError: Timed out retrying after 6000ms
+[LLM v2] qwen-ft / livre / attempt 2
+   42.7s | accepted: True
+=== repair RF3_qwen-ft_livre_exec3.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / livre / attempt 2
+   23.0s | accepted: True
+=== repair RF4_qwen-ft_livre_exec3.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com um nome de usuá
+[LLM v2] qwen-ft / livre / attempt 2
+   16.7s | accepted: True
+=== repair RF5_qwen-ft_livre_exec3.cy.js: CA5.1: deve listar todos os produtos disponíveis na tela "Products" após logar.: AssertionError: Timed out retrying afte
+[LLM v2] qwen-ft / livre / attempt 2
+   29.8s | accepted: True
+
+=== HU1_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.1s | attempts 1 | final errors: 0
+
+=== HU2_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   23.7s | attempts 1 | final errors: 0
+
+=== HU3_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   20.8s | attempts 1 | final errors: 0
+
+=== HU4_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   22.2s | attempts 1 | final errors: 0
+
+=== HU5_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   30.7s | attempts 1 | final errors: 0
+
+=== RF1_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.9s | attempts 1 | final errors: 0
+
+=== RF2_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   22.6s | attempts 1 | final errors: 0
+
+=== RF3_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   23.6s | attempts 1 | final errors: 0
+
+=== RF4_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.0s | attempts 1 | final errors: 0
+
+=== RF5_qwen-ft_estruturado_exec2
+[LLM v2] qwen-ft / estruturado / attempt 1
+   25.9s | attempts 1 | final errors: 0
+
+=== HU1_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   15.9s | attempts 1 | final errors: 0
+
+=== HU2_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   23.0s | attempts 1 | final errors: 0
+
+=== HU3_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   19.9s | attempts 1 | final errors: 0
+
+=== HU4_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   18.2s | attempts 1 | final errors: 0
+
+=== HU5_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   29.7s | attempts 1 | final errors: 0
+
+=== RF1_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   14.7s | attempts 1 | final errors: 0
+
+=== RF2_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   18.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   18.8s | attempts 1 | final errors: 0
+
+=== RF4_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   18.8s | attempts 1 | final errors: 0
+
+=== RF5_qwen-ft_estruturado_exec3
+[LLM v2] qwen-ft / estruturado / attempt 1
+   25.7s | attempts 1 | final errors: 0
+
+### Cypress run of 20 specs (qwen-ft/estruturado)...
+=== repair HU3_qwen-ft_estruturado_exec2.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   25.2s | accepted: True
+=== repair HU5_qwen-ft_estruturado_exec2.cy.js: CA5.1: deve mostrar todos os produtos disponíveis no “Products” página após login.: AssertionError: Timed out retrying a
+[LLM v2] qwen-ft / estruturado / attempt 2
+   36.6s | accepted: True
+=== repair RF1_qwen-ft_estruturado_exec2.cy.js: CA1: deve levar o usuário para a página de produtos após logar com nome e senha correto.: AssertionError: Timed out retr
+[LLM v2] qwen-ft / estruturado / attempt 2
+   26.1s | accepted: True
+=== repair RF2_qwen-ft_estruturado_exec2.cy.js: CA2: deve mostrar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar logar
+[LLM v2] qwen-ft / estruturado / attempt 2
+   22.6s | accepted: True
+=== repair RF3_qwen-ft_estruturado_exec2.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   22.9s | accepted: True
+=== repair RF4_qwen-ft_estruturado_exec2.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com um nome de usuá
+[LLM v2] qwen-ft / estruturado / attempt 2
+   23.1s | accepted: True
+=== repair RF5_qwen-ft_estruturado_exec2.cy.js: CA5.1: deve mostrar todos os produtos disponíveis no “Products” página após logar com sucesso.: AssertionError: Timed ou
+[LLM v2] qwen-ft / estruturado / attempt 2
+   26.9s | accepted: True
+=== repair HU3_qwen-ft_estruturado_exec3.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   24.2s | accepted: True
+=== repair HU4_qwen-ft_estruturado_exec3.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com credenciais inc
+[LLM v2] qwen-ft / estruturado / attempt 2
+   23.3s | accepted: True
+=== repair HU5_qwen-ft_estruturado_exec3.cy.js: CA5.1: deve apresentar todos os produtos disponíveis na tela "Products".: AssertionError: Timed out retrying after 6000m
+[LLM v2] qwen-ft / estruturado / attempt 2
+   30.1s | accepted: True
+=== repair RF2_qwen-ft_estruturado_exec3.cy.js: CA2: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   22.1s | accepted: True
+=== repair RF3_qwen-ft_estruturado_exec3.cy.js: CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar lo
+[LLM v2] qwen-ft / estruturado / attempt 2
+   24.4s | accepted: True
+=== repair RF4_qwen-ft_estruturado_exec3.cy.js: CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com um nome de usuá
+[LLM v2] qwen-ft / estruturado / attempt 2
+   26.2s | accepted: True
+=== repair RF5_qwen-ft_estruturado_exec3.cy.js: CA5.1: deve mostrar todos os produtos disponíveis no “Products” página após logar com sucesso.: AssertionError: Timed ou
+[LLM v2] qwen-ft / estruturado / attempt 2
+   24.4s | accepted: True
+Starting gemma-ft on port 8084
+##### 01:46 gemma-ft (executions 1-3)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+[LLM v2] gemma-ft / livre / attempt 2
+   23.6s | attempts 2 | final errors: 1
+
+=== HU2_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   15.5s | attempts 1 | final errors: 0
+
+=== HU3_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   26.2s | attempts 1 | final errors: 0
+
+=== HU4_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   16.6s | attempts 1 | final errors: 0
+
+=== HU5_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   21.2s | attempts 1 | final errors: 0
+
+=== RF1_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   12.6s | attempts 1 | final errors: 0
+
+=== RF2_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   15.6s | attempts 1 | final errors: 0
+
+=== RF3_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   14.2s | attempts 1 | final errors: 0
+
+=== RF4_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+[LLM v2] gemma-ft / livre / attempt 2
+   26.1s | attempts 2 | final errors: 1
+
+=== RF5_gemma-ft_livre_exec1
+[LLM v2] gemma-ft / livre / attempt 1
+   20.0s | attempts 1 | final errors: 0
+
+=== HU1_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+[LLM v2] gemma-ft / livre / attempt 2
+   26.0s | attempts 2 | final errors: 1
+
+=== HU2_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   15.5s | attempts 1 | final errors: 0
+
+=== HU3_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   15.8s | attempts 1 | final errors: 0
+
+=== HU4_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   13.7s | attempts 1 | final errors: 0
+
+=== HU5_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   22.5s | attempts 1 | final errors: 0
+
+=== RF1_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   13.6s | attempts 1 | final errors: 0
+
+=== RF2_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   18.2s | attempts 1 | final errors: 0
+
+=== RF3_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   16.6s | attempts 1 | final errors: 0
+
+=== RF4_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   14.6s | attempts 1 | final errors: 0
+
+=== RF5_gemma-ft_livre_exec2
+[LLM v2] gemma-ft / livre / attempt 1
+   24.0s | attempts 1 | final errors: 0
+
+=== HU1_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   13.5s | attempts 1 | final errors: 0
+
+=== HU2_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   14.8s | attempts 1 | final errors: 0
+
+=== HU3_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   15.6s | attempts 1 | final errors: 0
+
+=== HU4_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   14.7s | attempts 1 | final errors: 0
+
+=== HU5_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+[LLM v2] gemma-ft / livre / attempt 2
+   53.6s | attempts 2 | final errors: 0
+
+=== RF1_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   14.9s | attempts 1 | final errors: 0
+
+=== RF2_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== RF3_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   14.8s | attempts 1 | final errors: 0
+
+=== RF4_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+[LLM v2] gemma-ft / livre / attempt 2
+   27.0s | attempts 2 | final errors: 1
+
+=== RF5_gemma-ft_livre_exec3
+[LLM v2] gemma-ft / livre / attempt 1
+   19.1s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (gemma-ft/livre)...
+=== repair HU1_gemma-ft_livre_exec1.cy.js: CA1: deve exibir o nome do usuário na tela de login após o login com as informações corretas.: AssertionError: Timed out
+[LLM v2] gemma-ft / livre / attempt 2
+   16.5s | accepted: False
+=== repair HU2_gemma-ft_livre_exec1.cy.js: CA2: deve exibir a mensagem 'Epic sadface: Username and password do not match any user in this service' ao tentar logar 
+[LLM v2] gemma-ft / livre / attempt 2
+   19.1s | accepted: True
+=== repair HU3_gemma-ft_livre_exec1.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com a senha
+[LLM v2] gemma-ft / livre / attempt 2
+   21.8s | accepted: True
+=== repair HU4_gemma-ft_livre_exec1.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" ao tentar logar com a senha 'secret_sauce'.: Asser
+[LLM v2] gemma-ft / livre / attempt 2
+   21.1s | accepted: True
+=== repair HU5_gemma-ft_livre_exec1.cy.js: CA5.1: deve exibir os produtos listados no catálogo ao tentar logar com sucesso.: AssertionError: Timed out retrying aft
+[LLM v2] gemma-ft / livre / attempt 2
+   24.6s | accepted: True
+=== repair RF1_gemma-ft_livre_exec1.cy.js: CA1: deve exibir o nome de usuário e senha na tela de login ao tentar acessar "standard_user".: AssertionError: Timed ou
+[LLM v2] gemma-ft / livre / attempt 2
+   17.0s | accepted: True
+=== repair RF2_gemma-ft_livre_exec1.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com um nome
+[LLM v2] gemma-ft / livre / attempt 2
+   20.5s | accepted: True
+=== repair RF3_gemma-ft_livre_exec1.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com o nome 
+[LLM v2] gemma-ft / livre / attempt 2
+   18.9s | accepted: True
+=== repair RF4_gemma-ft_livre_exec1.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] gemma-ft / livre / attempt 2
+   17.7s | accepted: False
+=== repair RF5_gemma-ft_livre_exec1.cy.js: CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela "Products" após logar com sucesso.: AssertionErro
+[LLM v2] gemma-ft / livre / attempt 2
+   22.4s | accepted: True
+=== repair HU1_gemma-ft_livre_exec2.cy.js: CA1: deve exibir "Epic sadface: Login com senha válida" na tela de login ao tentar acessar os produtos.: AssertionError:
+[LLM v2] gemma-ft / livre / attempt 2
+   16.8s | accepted: False
+=== repair HU2_gemma-ft_livre_exec2.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" como mensagem de erro ao te
+[LLM v2] gemma-ft / livre / attempt 2
+   18.3s | accepted: True
+=== repair HU3_gemma-ft_livre_exec2.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com a senha
+[LLM v2] gemma-ft / livre / attempt 2
+   20.5s | accepted: True
+=== repair HU4_gemma-ft_livre_exec2.cy.js: CA4: deve exibir a mensagem 'Epic sadface: Sorry, this user has been locked out' ao tentar logar com a senha "secret_sau
+[LLM v2] gemma-ft / livre / attempt 2
+   17.9s | accepted: True
+=== repair HU5_gemma-ft_livre_exec2.cy.js: CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela "Products" após logar com sucesso.: AssertionErro
+[LLM v2] gemma-ft / livre / attempt 2
+   29.0s | accepted: False
+=== repair RF1_gemma-ft_livre_exec2.cy.js: CA1: deve exibir "Epic sadface: Username and password do not match any user in this service" na tela de login.: Assertio
+[LLM v2] gemma-ft / livre / attempt 2
+   18.4s | accepted: True
+=== repair RF2_gemma-ft_livre_exec2.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com o nome 
+[LLM v2] gemma-ft / livre / attempt 2
+   18.9s | accepted: True
+=== repair RF3_gemma-ft_livre_exec2.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com um nome
+[LLM v2] gemma-ft / livre / attempt 2
+   18.5s | accepted: True
+=== repair RF4_gemma-ft_livre_exec2.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" ao tentar logar com o nome de usuário "usuario".: 
+[LLM v2] gemma-ft / livre / attempt 2
+   24.8s | accepted: True
+=== repair RF5_gemma-ft_livre_exec2.cy.js: CA5.1: deve exibir todos os produtos listados no carrinho ao tentar fazer login.: AssertionError: Timed out retrying aft
+[LLM v2] gemma-ft / livre / attempt 2
+   29.7s | accepted: False
+=== repair HU1_gemma-ft_livre_exec3.cy.js: CA1: deve exibir o nome do usuário na tela de login ao tentar logar com informações válidas.: AssertionError: Timed out 
+[LLM v2] gemma-ft / livre / attempt 2
+   16.4s | accepted: True
+=== repair HU2_gemma-ft_livre_exec3.cy.js: CA2: deve exibir a mensagem 'Epic sadface: Username and password do not match any user in this service' ao tentar logar 
+[LLM v2] gemma-ft / livre / attempt 2
+   17.6s | accepted: True
+=== repair HU3_gemma-ft_livre_exec3.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com a senha
+[LLM v2] gemma-ft / livre / attempt 2
+   20.7s | accepted: True
+=== repair HU4_gemma-ft_livre_exec3.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" ao tentar logar com a senha 'secret_sauce'.: Asser
+[LLM v2] gemma-ft / livre / attempt 2
+   19.9s | accepted: True
+=== repair HU5_gemma-ft_livre_exec3.cy.js: CA5.1: deve apresentar os produtos listados após tentar usar o argumento 'list'.: AssertionError: Timed out retrying aft
+[LLM v2] gemma-ft / livre / attempt 2
+   28.9s | accepted: True
+=== repair RF1_gemma-ft_livre_exec3.cy.js: CA1: deve exibir "Epic sadface: Username and password do não corresponderem" na tela de login ao tentar usar o nome de u
+[LLM v2] gemma-ft / livre / attempt 2
+   19.0s | accepted: True
+=== repair RF2_gemma-ft_livre_exec3.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com um nome
+[LLM v2] gemma-ft / livre / attempt 2
+   18.4s | accepted: True
+=== repair RF3_gemma-ft_livre_exec3.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com um nome
+[LLM v2] gemma-ft / livre / attempt 2
+   18.1s | accepted: True
+=== repair RF4_gemma-ft_livre_exec3.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] gemma-ft / livre / attempt 2
+   15.9s | accepted: False
+=== repair RF5_gemma-ft_livre_exec3.cy.js: CA5.1: deve exibir os produtos listados no catálogo ao tentar logar com sucesso.: AssertionError: Timed out retrying aft
+[LLM v2] gemma-ft / livre / attempt 2
+   21.9s | accepted: True
+
+=== HU1_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   12.9s | attempts 1 | final errors: 0
+
+=== HU2_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   13.7s | attempts 1 | final errors: 0
+
+=== HU3_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   15.3s | attempts 1 | final errors: 0
+
+=== HU4_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.4s | attempts 1 | final errors: 0
+
+=== HU5_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   17.9s | attempts 1 | final errors: 0
+
+=== RF1_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   12.4s | attempts 1 | final errors: 0
+
+=== RF2_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.9s | attempts 1 | final errors: 0
+
+=== RF3_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.6s | attempts 1 | final errors: 0
+
+=== RF4_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   15.1s | attempts 1 | final errors: 0
+
+=== RF5_gemma-ft_estruturado_exec1
+[LLM v2] gemma-ft / estruturado / attempt 1
+   18.5s | attempts 1 | final errors: 0
+
+=== HU1_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   12.3s | attempts 1 | final errors: 0
+
+=== HU2_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.0s | attempts 1 | final errors: 0
+
+=== HU3_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   15.0s | attempts 1 | final errors: 0
+
+=== HU4_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   13.7s | attempts 1 | final errors: 0
+
+=== HU5_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   17.7s | attempts 1 | final errors: 0
+
+=== RF1_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   13.7s | attempts 1 | final errors: 0
+
+=== RF2_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   31.1s | attempts 1 | final errors: 0
+
+=== RF3_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.2s | attempts 1 | final errors: 0
+
+=== RF4_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.4s | attempts 1 | final errors: 0
+
+=== RF5_gemma-ft_estruturado_exec2
+[LLM v2] gemma-ft / estruturado / attempt 1
+   27.1s | attempts 1 | final errors: 0
+
+=== HU1_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   12.8s | attempts 1 | final errors: 0
+
+=== HU2_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.7s | attempts 1 | final errors: 0
+
+=== HU3_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.9s | attempts 1 | final errors: 0
+
+=== HU4_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.1s | attempts 1 | final errors: 0
+
+=== HU5_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   16.3s | attempts 1 | final errors: 0
+
+=== RF1_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   12.5s | attempts 1 | final errors: 0
+
+=== RF2_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.3s | attempts 1 | final errors: 0
+
+=== RF3_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.8s | attempts 1 | final errors: 0
+
+=== RF4_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   14.1s | attempts 1 | final errors: 0
+
+=== RF5_gemma-ft_estruturado_exec3
+[LLM v2] gemma-ft / estruturado / attempt 1
+   16.0s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (gemma-ft/estruturado)...
+=== repair HU1_gemma-ft_estruturado_exec1.cy.js: CA1: deve exibir a tela "Products" quando o usuário tentar acessar a página de login via senha correta.: AssertionError:
+[LLM v2] gemma-ft / estruturado / attempt 2
+   17.7s | accepted: True
+=== repair HU2_gemma-ft_estruturado_exec1.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com a senha
+[LLM v2] gemma-ft / estruturado / attempt 2
+   20.0s | accepted: True
+=== repair HU3_gemma-ft_estruturado_exec1.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" na tela de login após tenta
+[LLM v2] gemma-ft / estruturado / attempt 2
+   20.7s | accepted: True
+=== repair HU4_gemma-ft_estruturado_exec1.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" na tela de login após tentar usar a senha incorret
+[LLM v2] gemma-ft / estruturado / attempt 2
+   20.0s | accepted: True
+=== repair HU5_gemma-ft_estruturado_exec1.cy.js: CA5.1: deve exibir os produtos listados na tela "Products" após selecionar todos os itens.: AssertionError: Timed out re
+[LLM v2] gemma-ft / estruturado / attempt 2
+   20.9s | accepted: True
+=== repair RF1_gemma-ft_estruturado_exec1.cy.js: CA1: deve exibir o nome de usuário na tela de login e a senha no campo de login.: AssertionError: Timed out retrying aft
+[LLM v2] gemma-ft / estruturado / attempt 2
+   14.8s | accepted: True
+=== repair RF2_gemma-ft_estruturado_exec1.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" na tela de login ao tentar 
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.7s | accepted: True
+=== repair RF3_gemma-ft_estruturado_exec1.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com um nome
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.1s | accepted: True
+=== repair RF4_gemma-ft_estruturado_exec1.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" na tela de login após tentar logar com o nome de u
+[LLM v2] gemma-ft / estruturado / attempt 2
+   18.9s | accepted: True
+=== repair RF5_gemma-ft_estruturado_exec1.cy.js: CA5.1: deve exibir os produtos listados na tela "Products" após selecionar todos os itens.: AssertionError: Timed out re
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.9s | accepted: True
+=== repair HU1_gemma-ft_estruturado_exec2.cy.js: CA1: deve exibir a mensagem 'Login com senha válida' na tela de login ao tentar acessar "Products".: AssertionError: Tim
+[LLM v2] gemma-ft / estruturado / attempt 2
+   16.6s | accepted: True
+=== repair HU2_gemma-ft_estruturado_exec2.cy.js: CA2: deve exibir a mensagem "Epic sadface: Username and password do not match any user in this service" ao tentar logar 
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.3s | accepted: True
+=== repair HU3_gemma-ft_estruturado_exec2.cy.js: CA3: deve mostrar "Epic sadface: Username and password do not match any user in this service" em caso de login com senha
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.8s | accepted: True
+=== repair HU4_gemma-ft_estruturado_exec2.cy.js: CA4: deve mostrar a mensagem 'Epic sadface: Sorry, this user has been locked out' ao tentar logar com a senha inválida.:
+[LLM v2] gemma-ft / estruturado / attempt 2
+   18.2s | accepted: True
+=== repair HU5_gemma-ft_estruturado_exec2.cy.js: CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela de produtos após realizar login.: AssertionError:
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.2s | accepted: True
+=== repair RF1_gemma-ft_estruturado_exec2.cy.js: CA1: deve exibir o nome de usuário e senha na tela de login ao tentar acessar "https://www.saucedemo.com".: AssertionErr
+[LLM v2] gemma-ft / estruturado / attempt 2
+   16.2s | accepted: True
+=== repair RF2_gemma-ft_estruturado_exec2.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" na tela de login quando o u
+[LLM v2] gemma-ft / estruturado / attempt 2
+   18.7s | accepted: True
+=== repair RF3_gemma-ft_estruturado_exec2.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" na tela de login quando o u
+[LLM v2] gemma-ft / estruturado / attempt 2
+   18.8s | accepted: True
+=== repair RF4_gemma-ft_estruturado_exec2.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" na tela de login quando o usuário tentar acessar a
+[LLM v2] gemma-ft / estruturado / attempt 2
+   18.3s | accepted: True
+=== repair RF5_gemma-ft_estruturado_exec2.cy.js: CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela "Products" ao tentar fazer login.: AssertionError
+[LLM v2] gemma-ft / estruturado / attempt 2
+   27.7s | accepted: True
+=== repair HU1_gemma-ft_estruturado_exec3.cy.js: CA1: deve exibir a tela "Products" após o login, mostrando o nome do usuário e a senha correta.: AssertionError: Timed o
+[LLM v2] gemma-ft / estruturado / attempt 2
+   16.5s | accepted: True
+=== repair HU2_gemma-ft_estruturado_exec3.cy.js: CA2: deve mostrar a mensagem 'Epic sadface: Username and password do not match any user in this service' quando o login 
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.1s | accepted: True
+=== repair HU3_gemma-ft_estruturado_exec3.cy.js: CA3: deve mostrar "Epic sadface: Username and password do not match any user in this service" em caso de login com senha
+[LLM v2] gemma-ft / estruturado / attempt 2
+   20.2s | accepted: True
+=== repair HU4_gemma-ft_estruturado_exec3.cy.js: CA4: deve exibir a mensagem 'Epic sadface: Sorry, this user has been locked out' ao tentar logar com a senha não válida.
+[LLM v2] gemma-ft / estruturado / attempt 2
+   18.9s | accepted: True
+=== repair HU5_gemma-ft_estruturado_exec3.cy.js: CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela "Products" ao tentar fazer o login.: AssertionErr
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.4s | accepted: True
+=== repair RF1_gemma-ft_estruturado_exec3.cy.js: CA1: deve exibir o nome de usuário na tela de login e a senha no campo de login.: AssertionError: Timed out retrying aft
+[LLM v2] gemma-ft / estruturado / attempt 2
+   15.1s | accepted: True
+=== repair RF2_gemma-ft_estruturado_exec3.cy.js: CA2: deve exibir "Epic sadface: Username and password do not match any user in this service" na tela de login quando o u
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.8s | accepted: True
+=== repair RF3_gemma-ft_estruturado_exec3.cy.js: CA3: deve exibir "Epic sadface: Username and password do not match any user in this service" ao tentar logar com um nome
+[LLM v2] gemma-ft / estruturado / attempt 2
+   17.5s | accepted: True
+=== repair RF4_gemma-ft_estruturado_exec3.cy.js: CA4: deve exibir "Epic sadface: Sorry, this user has been locked out" ao tentar logar com o nome de usuário bloqueado e 
+[LLM v2] gemma-ft / estruturado / attempt 2
+   21.4s | accepted: True
+=== repair RF5_gemma-ft_estruturado_exec3.cy.js: CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela de produtos após realizar o login.: AssertionErro
+[LLM v2] gemma-ft / estruturado / attempt 2
+   19.0s | accepted: True
+##### 02:35 final evaluation
+Cypress: specs 1-40 of 396...
+Cypress: specs 41-80 of 396...
+Cypress: specs 81-120 of 396...
+Cypress: specs 121-160 of 396...
+Cypress: specs 161-200 of 396...
+Cypress: specs 201-240 of 396...
+Cypress: specs 241-280 of 396...
+Cypress: specs 281-320 of 396...
+Cypress: specs 321-360 of 396...
+Cypress: specs 361-396 of 396...
+
+versão/modelo/modo                       n   cypress   sintaxe    recall fora_mapa copia_exemplo   oraculo  executou   correto
+v1/gemma/livre                          30      0.00      0.50      0.00      0.00      0.00      0.00      0.00      0.00
+v1/llama/livre                          30      1.00      1.00      0.25      4.97      0.00      0.40      0.83      0.00
+v1/openai/livre                         30      1.00      1.00      0.65      3.33      0.00      0.40      0.90      0.17
+v1/qwen/livre                           30      0.10      0.67      0.08      1.37      0.00      0.30      0.00      0.00
+v2/gemma/estruturado                    30      1.00      1.00      0.79      0.00      0.23      0.07      0.13      0.00
+v2/gemma/livre                          30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v2/openai/estruturado                   30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v2/openai/livre                         30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v2/qwen/estruturado                     30      1.00      1.00      0.93      0.00      0.13      0.73      0.07      0.07
+v2/qwen/livre                           30      1.00      0.87      0.92      0.00      0.20      0.77      0.37      0.37
+v2/qwen-coder/estruturado               30      1.00      1.00      0.85      0.00      0.00      0.53      0.33      0.27
+v2/qwen-coder/livre                     30      1.00      0.77      0.88      0.77      0.30      0.50      0.27      0.13
+v3/gemma/estruturado                    30      1.00      1.00      0.73      0.00      0.07      0.00      0.10      0.00
+v3/gemma/livre                          30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v3/gemma-ft/estruturado                 30      1.00      1.00      0.64      0.00      0.00      0.77      0.03      0.00
+v3/gemma-ft/livre                       30      1.00      0.93      0.63      0.07      0.00      0.77      0.00      0.00
+v3/openai/estruturado                   30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3/openai/livre                         30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3/qwen/estruturado                     30      1.00      1.00      0.88      0.00      0.00      0.77      0.57      0.47
+v3/qwen/livre                           30      1.00      0.87      0.92      0.00      0.20      0.77      0.53      0.53
+v3/qwen-coder/estruturado               30      1.00      1.00      0.86      0.00      0.00      0.57      0.63      0.53
+v3/qwen-coder/livre                     30      1.00      0.90      0.88      0.53      0.13      0.70      0.40      0.37
+v3/qwen-coder-ft/estruturado            30      1.00      1.00      0.89      0.00      0.00      0.80      0.43      0.40
+v3/qwen-coder-ft/livre                  30      1.00      1.00      0.81      0.20      0.00      0.47      0.23      0.23
+v3/qwen-ft/estruturado                  30      1.00      1.00      0.75      0.00      0.00      0.77      0.30      0.30
+v3/qwen-ft/livre                        30      1.00      1.00      0.75      0.00      0.00      0.40      0.33      0.33
+v3-pre/gemma/estruturado                30      1.00      1.00      0.73      0.00      0.07      0.00      0.10      0.00
+v3-pre/gemma/livre                      30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v3-pre/gemma-ft/estruturado             30      1.00      1.00      0.66      0.00      0.00      0.73      0.00      0.00
+v3-pre/gemma-ft/livre                   30      1.00      0.93      0.64      0.07      0.00      0.77      0.00      0.00
+v3-pre/openai/estruturado               30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3-pre/openai/livre                     30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3-pre/qwen/estruturado                 30      1.00      1.00      0.91      0.00      0.00      0.87      0.47      0.47
+v3-pre/qwen/livre                       30      1.00      0.87      0.93      0.00      0.20      0.77      0.50      0.50
+v3-pre/qwen-coder/estruturado           30      1.00      1.00      0.86      0.00      0.00      0.57      0.67      0.53
+v3-pre/qwen-coder/livre                 30      1.00      0.90      0.88      0.53      0.13      0.73      0.40      0.37
+v3-pre/qwen-coder-ft/estruturado        30      1.00      1.00      0.92      0.00      0.00      0.80      0.47      0.40
+v3-pre/qwen-coder-ft/livre              30      1.00      1.00      0.86      0.20      0.00      0.57      0.23      0.23
+v3-pre/qwen-ft/estruturado              30      1.00      1.00      0.76      0.00      0.00      0.80      0.30      0.30
+v3-pre/qwen-ft/livre                    30      1.00      1.00      0.83      0.00      0.00      0.67      0.33      0.33
+##### 03:39 done

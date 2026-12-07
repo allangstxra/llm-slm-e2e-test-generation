@@ -1,0 +1,15 @@
+describe("HU5: Check for missing `)` after an argument list", () => {
+  it("CA5.1: deve apresentar os produtos listados após tentar usar o argumento 'list'.", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#first-name").type("Carla")
+    cy.get("#last-name").type("Dias")
+    cy.get("#postal-code").type("01310-100")
+    cy.get("#continue").click()
+    cy.url().should("include", "/inventory.html")
+    cy.get(".complete-text").should("contain", "Thank you for your order!")
+  })
+})

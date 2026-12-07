@@ -1,0 +1,8 @@
+describe("HU3: Visualizar erro ao tentar logar com usuário inválido", () => {
+  it("CA3: deve exibir a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar logar com senha incorreta.", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("invalid_user")
+    cy.get("#login-button").click()
+    cy.url().should("include", "/checkout-step-two.html")
+  })
+})

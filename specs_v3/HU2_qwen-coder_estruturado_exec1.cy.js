@@ -1,0 +1,9 @@
+describe("HU2: Mensagem de erro ao realizar o login", () => {
+  it("CA2: deve visualizar mensagem de erro ao realizar o login informando o meu usuário válido uma senha inválida", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("wrong_password")
+    cy.get("#login-button").click()
+    cy.get(".error-message-container").should("contain", "Epic sadface: Username and password do not match any user in this service")
+  })
+})

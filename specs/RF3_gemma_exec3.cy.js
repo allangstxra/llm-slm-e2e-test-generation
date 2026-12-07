@@ -1,0 +1,1 @@
+Okay, I understand. I will generate E2E test scripts for the given requirement, using the provided selectors. I will focus on the relevant sections and ensure that the code is well-structured, readable, and follows the specified conventions. I will prioritize the most important and relevant sections.

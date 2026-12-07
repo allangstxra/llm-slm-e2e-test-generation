@@ -1,0 +1,1018 @@
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU2_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU3_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== HU4_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== HU5_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   5.3s | attempts 1 | final errors: 0
+
+=== RF1_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.5s | attempts 1 | final errors: 0
+
+=== RF2_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.9s | attempts 1 | final errors: 0
+
+=== RF3_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF4_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF5_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   6.6s | attempts 1 | final errors: 0
+
+=== HU1_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== HU2_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== HU3_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.2s | attempts 1 | final errors: 0
+
+=== HU4_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU5_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   9.2s | attempts 1 | final errors: 0
+
+=== RF1_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF2_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF3_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF4_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF5_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   5.9s | attempts 1 | final errors: 0
+
+=== HU1_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU2_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU3_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU4_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== HU5_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   5.1s | attempts 1 | final errors: 0
+
+=== RF1_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.5s | attempts 1 | final errors: 0
+
+=== RF2_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF3_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   1.9s | attempts 1 | final errors: 0
+
+=== RF4_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== RF5_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   5.9s | attempts 1 | final errors: 0
+
+=== HU1_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU2_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.5s | attempts 1 | final errors: 0
+
+=== HU3_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== HU4_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== HU5_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   6.0s | attempts 1 | final errors: 0
+
+=== RF1_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF2_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF3_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF4_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF5_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   5.6s | attempts 1 | final errors: 0
+
+=== HU1_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.4s | attempts 1 | final errors: 0
+
+=== HU2_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== HU3_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== HU4_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU5_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   5.0s | attempts 1 | final errors: 0
+
+=== RF1_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF2_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF3_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF4_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   1.6s | attempts 1 | final errors: 0
+
+=== RF5_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   4.9s | attempts 1 | final errors: 0
+
+=== HU1_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.5s | attempts 1 | final errors: 0
+
+=== HU2_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU3_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== HU4_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== HU5_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   5.2s | attempts 1 | final errors: 0
+
+=== RF1_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF2_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF3_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== RF4_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.7s | attempts 1 | final errors: 0
+
+=== RF5_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   5.3s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   117.3s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   164.6s | attempts 2 | final errors: 1
+
+=== HU3_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   54.1s | attempts 2 | final errors: 1
+
+=== HU4_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   57.1s | attempts 2 | final errors: 2
+
+=== HU5_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   729.7s | attempts 2 | final errors: 1
+
+=== RF1_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   26.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   58.9s | attempts 2 | final errors: 1
+
+=== RF3_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   49.2s | attempts 2 | final errors: 1
+
+=== RF4_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   51.8s | attempts 2 | final errors: 1
+
+=== RF5_qwen-coder_livre_exec1
+[LLM v2] qwen-coder / livre / attempt 1
+   198.2s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   19.9s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   70.2s | attempts 2 | final errors: 1
+
+=== HU3_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   66.6s | attempts 2 | final errors: 1
+
+=== HU4_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   81.4s | attempts 2 | final errors: 1
+
+=== HU5_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   506.9s | attempts 2 | final errors: 2
+
+=== RF1_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+   20.6s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   48.0s | attempts 2 | final errors: 1
+
+=== RF3_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   52.9s | attempts 2 | final errors: 1
+
+=== RF4_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   52.4s | attempts 2 | final errors: 1
+
+=== RF5_qwen-coder_livre_exec2
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   414.1s | attempts 2 | final errors: 1
+
+=== HU1_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+   20.0s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   52.2s | attempts 2 | final errors: 1
+
+=== HU3_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   60.6s | attempts 2 | final errors: 1
+
+=== HU4_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   66.3s | attempts 2 | final errors: 1
+
+=== HU5_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   376.9s | attempts 2 | final errors: 1
+
+=== RF1_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+   22.4s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   53.7s | attempts 2 | final errors: 1
+
+=== RF3_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   60.0s | attempts 2 | final errors: 1
+
+=== RF4_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   46.8s | attempts 2 | final errors: 1
+
+=== RF5_qwen-coder_livre_exec3
+[LLM v2] qwen-coder / livre / attempt 1
+[LLM v2] qwen-coder / livre / attempt 2
+   358.3s | attempts 2 | final errors: 1
+
+=== HU1_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   35.6s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   27.0s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.0s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   28.3s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   46.7s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   22.4s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   18.3s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   24.3s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.0s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_estruturado_exec1
+[LLM v2] qwen-coder / estruturado / attempt 1
+   72.0s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   22.4s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.6s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.3s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   24.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   42.0s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   25.2s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   25.8s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   24.3s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   21.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_estruturado_exec2
+[LLM v2] qwen-coder / estruturado / attempt 1
+   61.7s | attempts 1 | final errors: 0
+
+=== HU1_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   22.0s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.6s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.0s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   25.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   68.9s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   22.1s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   27.4s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   26.3s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   29.0s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder_estruturado_exec3
+[LLM v2] qwen-coder / estruturado / attempt 1
+   30.8s | attempts 1 | final errors: 0
+
+=== HU1_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   36.5s | attempts 1 | final errors: 0
+
+=== HU2_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   24.3s | attempts 1 | final errors: 0
+
+=== HU3_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   22.4s | attempts 1 | final errors: 0
+
+=== HU4_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   21.8s | attempts 1 | final errors: 0
+
+=== HU5_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   464.7s | attempts 2 | final errors: 1
+
+=== RF1_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   18.5s | attempts 1 | final errors: 0
+
+=== RF2_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   26.2s | attempts 1 | final errors: 0
+
+=== RF3_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   25.5s | attempts 1 | final errors: 0
+
+=== RF4_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   21.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   510.4s | attempts 2 | final errors: 1
+
+=== HU1_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   18.3s | attempts 1 | final errors: 0
+
+=== HU2_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   24.1s | attempts 1 | final errors: 0
+
+=== HU3_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   24.2s | attempts 1 | final errors: 0
+
+=== HU4_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   21.5s | attempts 1 | final errors: 0
+
+=== HU5_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   241.9s | attempts 1 | final errors: 0
+
+=== RF1_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   18.8s | attempts 1 | final errors: 0
+
+=== RF2_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   20.2s | attempts 1 | final errors: 0
+
+=== RF3_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   24.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   21.2s | attempts 1 | final errors: 0
+
+=== RF5_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   471.5s | attempts 2 | final errors: 1
+
+=== HU1_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   19.3s | attempts 1 | final errors: 0
+
+=== HU2_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   31.9s | attempts 1 | final errors: 0
+
+=== HU3_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   25.1s | attempts 1 | final errors: 0
+
+=== HU4_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   21.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   417.4s | attempts 2 | final errors: 1
+
+=== RF1_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   18.9s | attempts 1 | final errors: 0
+
+=== RF2_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   23.1s | attempts 1 | final errors: 0
+
+=== RF3_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   22.8s | attempts 1 | final errors: 0
+
+=== RF4_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   21.4s | attempts 1 | final errors: 0
+
+=== RF5_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   199.7s | attempts 1 | final errors: 0
+
+=== HU1_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   46.4s | attempts 1 | final errors: 0
+
+=== HU2_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   25.5s | attempts 1 | final errors: 0
+
+=== HU3_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   25.5s | attempts 1 | final errors: 0
+
+=== HU4_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   23.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   62.2s | attempts 1 | final errors: 0
+
+=== RF1_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   31.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   28.9s | attempts 1 | final errors: 0
+
+=== RF3_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   24.6s | attempts 1 | final errors: 0
+
+=== RF4_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   24.2s | attempts 1 | final errors: 0
+
+=== RF5_qwen_estruturado_exec1
+[LLM v2] qwen / estruturado / attempt 1
+   160.4s | attempts 1 | final errors: 0
+
+=== HU1_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   33.1s | attempts 1 | final errors: 0
+
+=== HU2_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   26.4s | attempts 1 | final errors: 0
+
+=== HU3_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   28.0s | attempts 1 | final errors: 0
+
+=== HU4_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   28.0s | attempts 1 | final errors: 0
+
+=== HU5_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   75.8s | attempts 1 | final errors: 0
+
+=== RF1_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   24.0s | attempts 1 | final errors: 0
+
+=== RF2_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   26.7s | attempts 1 | final errors: 0
+
+=== RF3_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   28.2s | attempts 1 | final errors: 0
+
+=== RF4_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   28.0s | attempts 1 | final errors: 0
+
+=== RF5_qwen_estruturado_exec2
+[LLM v2] qwen / estruturado / attempt 1
+   88.8s | attempts 1 | final errors: 0
+
+=== HU1_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   44.0s | attempts 1 | final errors: 0
+
+=== HU2_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   29.1s | attempts 1 | final errors: 0
+
+=== HU3_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   25.5s | attempts 1 | final errors: 0
+
+=== HU4_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   24.9s | attempts 1 | final errors: 0
+
+=== HU5_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   152.4s | attempts 1 | final errors: 0
+
+=== RF1_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   28.2s | attempts 1 | final errors: 0
+
+=== RF2_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   27.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   25.1s | attempts 1 | final errors: 0
+
+=== RF4_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   27.7s | attempts 1 | final errors: 0
+
+=== RF5_qwen_estruturado_exec3
+[LLM v2] qwen / estruturado / attempt 1
+   129.3s | attempts 1 | final errors: 0
+
+=== HU1_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   61.6s | attempts 2 | final errors: 1
+
+=== HU2_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   49.6s | attempts 2 | final errors: 1
+
+=== HU3_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   49.8s | attempts 2 | final errors: 1
+
+=== HU4_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.9s | attempts 2 | final errors: 1
+
+=== HU5_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   59.0s | attempts 2 | final errors: 1
+
+=== RF1_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   47.6s | attempts 2 | final errors: 1
+
+=== RF2_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   48.2s | attempts 2 | final errors: 1
+
+=== RF3_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   47.9s | attempts 2 | final errors: 1
+
+=== RF4_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   47.8s | attempts 2 | final errors: 1
+
+=== RF5_gemma_livre_exec1
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   52.9s | attempts 2 | final errors: 1
+
+=== HU1_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   49.3s | attempts 2 | final errors: 1
+
+=== HU2_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.6s | attempts 2 | final errors: 1
+
+=== HU3_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   47.9s | attempts 2 | final errors: 1
+
+=== HU4_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   47.7s | attempts 2 | final errors: 1
+
+=== HU5_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   53.2s | attempts 2 | final errors: 1
+
+=== RF1_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.2s | attempts 2 | final errors: 1
+
+=== RF2_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   52.2s | attempts 2 | final errors: 1
+
+=== RF3_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   48.0s | attempts 2 | final errors: 1
+
+=== RF4_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   46.7s | attempts 2 | final errors: 1
+
+=== RF5_gemma_livre_exec2
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   50.4s | attempts 2 | final errors: 1
+
+=== HU1_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.3s | attempts 2 | final errors: 1
+
+=== HU2_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.6s | attempts 2 | final errors: 1
+
+=== HU3_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.7s | attempts 2 | final errors: 1
+
+=== HU4_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.6s | attempts 2 | final errors: 1
+
+=== HU5_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   53.3s | attempts 2 | final errors: 1
+
+=== RF1_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   47.6s | attempts 2 | final errors: 1
+
+=== RF2_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.4s | attempts 2 | final errors: 1
+
+=== RF3_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.0s | attempts 2 | final errors: 1
+
+=== RF4_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   45.7s | attempts 2 | final errors: 1
+
+=== RF5_gemma_livre_exec3
+[LLM v2] gemma / livre / attempt 1
+[LLM v2] gemma / livre / attempt 2
+   65.4s | attempts 2 | final errors: 1
+
+=== HU1_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   30.4s | attempts 1 | final errors: 0
+
+=== HU2_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   16.6s | attempts 1 | final errors: 0
+
+=== HU3_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   16.2s | attempts 1 | final errors: 0
+
+=== HU4_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   19.9s | attempts 1 | final errors: 0
+
+=== HU5_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   53.8s | attempts 1 | final errors: 0
+
+=== RF1_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   15.8s | attempts 1 | final errors: 0
+
+=== RF2_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   16.8s | attempts 1 | final errors: 0
+
+=== RF3_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   14.4s | attempts 1 | final errors: 0
+
+=== RF4_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   14.1s | attempts 1 | final errors: 0
+
+=== RF5_gemma_estruturado_exec1
+[LLM v2] gemma / estruturado / attempt 1
+   33.9s | attempts 1 | final errors: 0
+
+=== HU1_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   19.1s | attempts 1 | final errors: 0
+
+=== HU2_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   16.1s | attempts 1 | final errors: 0
+
+=== HU3_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   16.1s | attempts 1 | final errors: 0
+
+=== HU4_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   15.5s | attempts 1 | final errors: 0
+
+=== HU5_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   31.2s | attempts 1 | final errors: 0
+
+=== RF1_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   21.4s | attempts 1 | final errors: 0
+
+=== RF2_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   19.3s | attempts 1 | final errors: 0
+
+=== RF3_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   14.5s | attempts 1 | final errors: 0
+
+=== RF4_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   14.0s | attempts 1 | final errors: 0
+
+=== RF5_gemma_estruturado_exec2
+[LLM v2] gemma / estruturado / attempt 1
+   31.1s | attempts 1 | final errors: 0
+
+=== HU1_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   21.3s | attempts 1 | final errors: 0
+
+=== HU2_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   17.6s | attempts 1 | final errors: 0
+
+=== HU3_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   16.3s | attempts 1 | final errors: 0
+
+=== HU4_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   13.9s | attempts 1 | final errors: 0
+
+=== HU5_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   30.9s | attempts 1 | final errors: 0
+
+=== RF1_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   21.3s | attempts 1 | final errors: 0
+
+=== RF2_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   19.1s | attempts 1 | final errors: 0
+
+=== RF3_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   14.4s | attempts 1 | final errors: 0
+
+=== RF4_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   14.1s | attempts 1 | final errors: 0
+
+=== RF5_gemma_estruturado_exec3
+[LLM v2] gemma / estruturado / attempt 1
+   53.7s | attempts 1 | final errors: 0

@@ -1,0 +1,15 @@
+describe("Continuar o checkout sem o último nome exibe 'Error: Last Name is required'", () => {
+  it("deve exigir o último nome", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-onesie").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#first-name").type("João")
+    cy.get("#postal-code").type("70040-010")
+    cy.get("#continue").click()
+    cy.get(".error-message-container").should("contain", "Error: Last Name is required")
+  })
+})

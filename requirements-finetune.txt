@@ -1,0 +1,9 @@
+# Fine-tuning dependencies (src/finetune/treinar.py), run on Google Colab with a T4 GPU.
+# transformers and peft are the versions pinned in finetune/finetune_colab.ipynb.
+# torch and accelerate were the versions preinstalled on Colab in October 2026; their exact
+# versions were not recorded during training.
+transformers==4.57.6
+peft==0.17.1
+accelerate
+torch
+# GGUF export uses llama.cpp's own requirements: llama.cpp/requirements/requirements-convert_hf_to_gguf.txt

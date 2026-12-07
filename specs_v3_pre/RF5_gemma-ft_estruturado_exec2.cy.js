@@ -1,0 +1,15 @@
+describe("RF5: Login e Checkout com CEP", () => {
+  it("CA5.1: deve exibir todos os produtos selecionados pelo usuário na tela \"Products\" ao tentar fazer login.", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#shopping_cart_container").click()
+    cy.url().should("include", "/inventory.html")
+    cy.get("#first-name").should("contain", "Carla")
+    cy.get("#last-name").should("contain", "Dias")
+    cy.get("#postal-code").should("contain", "70040-000")
+    cy.get("#continue").should("contain", "Continue")
+    cy.get("#login-button").should("not.exist")
+  })
+})

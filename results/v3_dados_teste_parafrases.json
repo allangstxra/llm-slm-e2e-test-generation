@@ -1,0 +1,442 @@
+[
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá validar as credenciais fornecidas durante o login. CA1: Caso apenas o nome de usuário esteja correto e a senha seja inválida, o acesso deve ser negado."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: Uma mensagem de erro deverá ser apresentada sempre que as informações de autenticação não coincidirem com os dados cadastrados. CA2: A mensagem precisa ser clara e destacar o motivo da falha."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF3: O recurso de login não deve informar se o nome de usuário é correto, devendo apenas sinalizar a tentativa malsucedida de autenticação. CA3: Nenhum detalhe específico sobre qual campo está incorreto pode ser exibido."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: No evento de credenciais inválidas, o processo de login deverá ser interrompido imediatamente, impedindo a navegação pelo ambiente interno da loja. CA4: O usuário permanece na tela de login."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: Alertas de autenticação mal-sucedida deverão ser destacados visualmente, a fim de não passarem despercebidos ao usuário. CA5: Utilize cor de destaque e, se possível, ícone informativo."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU1: COMO UM cliente que digitou corretamente seu usuário, DESEJO ser informado se a senha está incorreta PARA poder tentar novamente com a informação adequada. CA1: O feedback deve ocorrer instantaneamente, sem recarregar a página."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU2: COMO UM usuário comum, DESEJO não receber detalhes técnicos sobre o erro PARA preservar a segurança da minha conta. CA2: Não deve ser mencionada a validade de usuário ou senha."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU3: COMO UM visitante da loja virtual, DESEJO visualizar mensagens de erro amigáveis em tentativas de login inválidas PARA facilitar meu entendimento sobre o que aconteceu. CA3: Linguagem simples e acessível."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU4: COMO UM consumidor, DESEJO que a plataforma me permita corrigir a senha digitada sem apagar o campo do usuário PARA acelerar minha próxima tentativa de acesso. CA4: O campo de nome de usuário deve permanecer preenchido."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU5: COMO UM usuário que cometeu erro de digitação na senha, DESEJO poder reenviar o formulário de login prontamente PARA realizar múltiplas tentativas sem obstáculos. CA5: Botão de envio deve ser reabilitado imediatamente após exibição do erro."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá validar a existência do nome de usuário informado durante o processo de autenticação. CA1: Caso o nome informado não conste no banco de dados, a autenticação será recusada."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: O sistema deverá exibir uma mensagem de erro apropriada ao usuário caso o nome de usuário não seja reconhecido. CA2: A mensagem de erro deverá ser distinta daquela mostrada quando a senha está incorreta."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "RF3: O sistema deverá registrar tentativas de login malsucedidas devido a nomes de usuário inválidos para fins de auditoria. CA3: O registro deverá incluir data, hora e o nome de usuário informado."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: O sistema deverá impedir o acesso à área restrita para qualquer combinação de usuário inexistente com senha válida. CA4: O sistema não deverá revelar ao usuário se a senha informada está correta."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: O sistema deverá limitar o número de tentativas de login fracassadas consecutivas envolvendo nomes de usuário não cadastrados. CA5: Após exceder o limite, o IP do usuário deverá ser temporariamente bloqueado."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "HU1: COMO UM usuário comum, DESEJO ser avisado imediatamente quando digitar um nome de usuário não cadastrado, PARA que eu possa corrigir o equívoco rapidamente. CA1: A notificação deverá ser visual e fácil de compreender."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU2: COMO UM administrador, DESEJO acessar relatórios de tentativas de login com usuários inexistentes, PARA identificar possíveis ataques de força bruta. CA2: Os relatórios deverão ser acessíveis via painel administrativo."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU3: COMO UM visitante, DESEJO que o sistema não revele se uma conta realmente existe ao tentar acessar com um nome de usuário desconhecido, PARA evitar exposição de informações sensíveis. CA3: A resposta do sistema deve ser genérica para tentativas inválidas."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU4: COMO UM usuário distraído, DESEJO receber sugestões sobre possíveis erros de digitação no campo de nome de usuário, PARA facilitar a correção caso eu tenha cometido um engano. CA4: O sistema pode sugerir nomes semelhantes existentes."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "HU5: COMO UM especialista em suporte técnico, DESEJO rastrear facilmente falhas de login causadas por nomes de usuário incorretos, PARA reduzir o tempo de resolução de chamados. CA5: Os logs deverão conter detalhes relevantes e de fácil acesso."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá identificar tentativas de login realizadas por contas de usuários bloqueadas. CA1: Quando um usuário bloqueado tentar acessar, o sistema reconhecerá a restrição."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: O sistema terá que exibir uma mensagem de erro explícita em caso de bloqueio de conta durante a autenticação. CA2: A informação apresentada explicitará que o acesso está impedido devido ao bloqueio."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF3: Interfaces de entrada (campos de login) deverão validar credenciais e verificar o status da conta antes de conceder permissão. CA3: Usuários inativos ou bloqueados não avançarão para o ambiente autenticado, mesmo com senha correta."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: Os registros de tentativas de acesso frustradas precisam ser armazenados no banco de dados para posteriores auditorias de segurança. CA4: Cada falha de autenticação de usuário bloqueado será persistida."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: O sistema precisa garantir que notificações relevantes sejam encaminhadas ao suporte, caso um número preestabelecido de logins falhos ocorra em sequência para contas bloqueadas. CA5: Um alerta automatizado é disparado caso o limite seja excedido."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU1: COMO UM usuário bloqueado, DESEJO ser informado de maneira clara sobre o motivo pelo qual meu login foi recusado PARA compreender que não se trata de erro de senha. CA1: Uma notificação específica detalha que a conta está bloqueada."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU2: COMO UM administrador de sistema, DESEJO monitorar tentativas de autenticação feitas por usuários bloqueados PARA reforçar a análise de segurança. CA2: É gerado um relatório com histórico de tentativas de login recusadas."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU3: COMO UM usuário qualquer, DESEJO que o sistema não revele se a senha está correta ao informar sobre o bloqueio PARA proteger informações sensíveis contra potenciais invasores. CA3: A resposta ao usuário não expõe detalhes sobre senha correta."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU4: COMO UM operador do suporte técnico, DESEJO receber notificações automáticas sempre que houver repetidas tentativas de login por uma conta bloqueada PARA agir rapidamente em casos suspeitos. CA4: O sistema envia comunicados automáticos para o suporte."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU5: COMO UM usuário bloqueado, DESEJO poder acessar informações ou instruções sobre como solicitar o desbloqueio da minha conta PARA dar encaminhamento ao problema. CA5: O sistema apresenta orientações claras para recuperação ou contato com o suporte."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá validar as credenciais inseridas pelo usuário durante o processo de autenticação. CA1: As informações deverão ser verificadas em comparação com a base de dados cadastrada."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: O sistema deverá exibir uma mensagem de boas-vindas após a realização do login bem-sucedido. CA2: A mensagem precisa ser visível por pelo menos 4 segundos na tela inicial."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF3: A aplicação deverá redirecionar automaticamente o usuário autenticado para a página de produtos. CA3: O redirecionamento deve ocorrer apenas após verificação positiva das credenciais fornecidas."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: É necessário que todo o fluxo de login esteja protegido por protocolo seguro HTTPS. CA4: Todas as requisições e respostas nesta etapa deverão ser encriptadas."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: O sistema deverá registrar o horário do acesso bem-sucedido no histórico do usuário. CA5: O registro precisa incluir data completa e endereço IP de acesso."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU1: COMO UM cliente, DESEJO poder acessar minha conta utilizando credenciais válidas PARA conseguir utilizar os recursos da loja online. CA1: O acesso deve ser liberado somente para contas previamente cadastradas."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU2: COMO UM visitante, DESEJO ser informado caso minhas credenciais estejam corretas PARA saber que o login aconteceu sem erros. CA2: Notificações claras e visíveis devem ser fornecidas ao usuário."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU3: COMO UM usuário autenticado, DESEJO visualizar imediatamente os produtos disponíveis PARA agilizar meu processo de compra. CA3: A interface de produtos precisa ser carregada sem atrasos perceptíveis."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU4: COMO UM cliente frequente, DESEJO que meus últimos acessos fiquem salvos PARA poder monitorar minha atividade na plataforma. CA4: O histórico precisa ser atualizado toda vez que o login for feito com sucesso."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU5: COMO UM usuário, DESEJO que meus dados de login sejam tratados com confidencialidade PARA garantir minha privacidade e segurança. CA5: As informações sensíveis não podem ser expostas em logs visíveis ou mensagens de erro."
+ }
+]

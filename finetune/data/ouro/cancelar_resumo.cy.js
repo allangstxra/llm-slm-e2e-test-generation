@@ -1,0 +1,17 @@
+describe("Cancelar o pedido na tela Checkout: Overview volta para a lista de produtos", () => {
+  it("deve voltar para os produtos", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-bike-light").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#first-name").type("Maria")
+    cy.get("#last-name").type("Souza")
+    cy.get("#postal-code").type("30130-000")
+    cy.get("#continue").click()
+    cy.get("#cancel").click()
+    cy.url().should("include", "/inventory.html")
+  })
+})

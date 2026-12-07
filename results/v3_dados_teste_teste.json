@@ -1,0 +1,442 @@
+[
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "texto": "RF1: O sistema deverá negar o acesso à área de cliente quando uma senha inserida não corresponder à senha cadastrada. CA1: Deve ser exibida uma mensagem de erro informando que a senha está incorreta."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "texto": "RF2: O sistema deverá impedir o login se a senha digitada pelo usuário não for igual à senha registrada em seu cadastro. CA2: Uma notificação visual de erro deve aparecer alertando sobre a senha incorreta."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "wrong_password"
+  ],
+  "texto": "RF3: O sistema deverá bloquear a autenticação de clientes quando a senha fornecida estiver diferente da senha existente no banco de dados. CA3: O usuário deverá visualizar imediatamente um aviso de que a senha utilizada está errada."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: O sistema deverá recusar tentativas de entrada caso o campo senha seja preenchido de maneira inválida por um cliente cadastrado. CA4: O sistema deverá retornar uma mensagem clara indicando erro de senha."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: O sistema deverá exibir uma mensagem de erro para o cliente caso a senha informada não seja a correta registrada em seu perfil. CA5: Não deve ser permitido o prosseguimento para a loja."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "texto": "HU6: COMO UM cliente cadastrado, DESEJO ser informado se eu digitar uma senha incorreta ao tentar acessar a loja, PARA saber que preciso corrigir minha senha. CA6: Exibir mensagem de erro de senha inválida e negar o acesso."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU7: COMO UM usuário já registrado, DESEJO receber um aviso caso minha senha não esteja correta ao tentar entrar, PARA poder tentar novamente. CA7: O sistema deve mostrar um alerta específico de erro de senha."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "wrong_password"
+  ],
+  "texto": "HU8: COMO UM cliente com cadastro ativo, DESEJO que o sistema impeça meu acesso caso eu erre a senha, PARA proteger meus dados. CA8: Apresentar uma mensagem de senha incorreta e bloquear o login."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "texto": "HU9: COMO UM usuário logado previamente, DESEJO receber um feedback ao digitar a senha errada, PARA saber que houve falha na autenticação. CA9: Notificar imediatamente sobre a senha incorreta e não autenticar."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "selecionado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "texto": "HU10: COMO UM consumidor cadastrado na plataforma, DESEJO que o sistema sinalize erro ao informar a senha errada, PARA garantir a segurança da minha conta. CA10: O acesso à loja deve ser negado e uma mensagem de senha errada apresentada."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá validar se o nome de usuário informado existe no banco de dados de usuários. CA1: Caso o nome de usuário não seja encontrado, o acesso deverá ser negado."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: O sistema deverá negar o acesso ao usuário sempre que for informado um nome de usuário inexistente. CA2: O sistema deve exibir uma mensagem de erro informando que o nome de usuário não pertence a nenhuma conta."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF3: O sistema deverá checar todos os nomes de usuários cadastrados no momento do login. CA3: Caso o nome informado não esteja presente, a autenticação não deve ser concedida."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: O sistema deverá apresentar uma mensagem de erro sempre que um nome de usuário não cadastrado for utilizado na tentativa de login. CA4: O usuário deve permanecer na tela de login e não deve acessar a área restrita."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "wrong_password"
+  ],
+  "texto": "RF5: O sistema deverá impedir o acesso a qualquer recurso protegido quando o nome de usuário fornecido não corresponde a um usuário registrado. CA5: O acesso só será liberado quando um nome de usuário existente for utilizado."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "HU6: COMO UM visitante do e-commerce, DESEJO receber uma notificação de erro ao tentar acessar o sistema com um nome de usuário que não existe PARA que eu saiba que não possuo cadastro. CA6: O sistema deverá exibir mensagem informando que o nome de usuário é inválido."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU7: COMO UM usuário tentando efetuar login, DESEJO que o sistema não permita o acesso caso meu nome de usuário não esteja cadastrado PARA proteger as informações dos clientes. CA7: O acesso ao painel deve permanecer bloqueado enquanto o usuário informado não existir."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "HU8: COMO UM possível cliente, DESEJO ser avisado que meu nome de usuário não é reconhecido no sistema PARA que eu possa tentar recuperar ou criar uma conta. CA8: O sistema deve apresentar uma opção de criação ou recuperação de conta ao tentar login com nome inexistente."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "HU9: COMO UM usuário, DESEJO saber imediatamente se digitei um nome de usuário inexistente ao tentar entrar PARA evitar tentativas desnecessárias. CA9: O sistema deve retornar o erro sem autenticar ou carregar páginas restritas."
+ },
+ {
+  "esperado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "invalid_user",
+   "secret_sauce"
+  ],
+  "texto": "HU10: COMO UM visitante que utiliza um nome de usuário errado, DESEJO que o sistema impeça meu acesso e informe o motivo PARA garantir a segurança da plataforma. CA10: O sistema não deverá progredir para o ambiente logado enquanto o nome de usuário não for correspondente a cadastro válido."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá impedir o acesso de clientes cuja conta esteja suspensa, exibindo uma mensagem informando o bloqueio. CA1: Tentativa de login com usuário suspenso resulta em feedback claro ao usuário, sem acesso ao sistema."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: O sistema deverá verificar, no momento do login, se o status da conta do cliente é 'bloqueado' e, em caso afirmativo, negar o acesso com uma notificação apropriada. CA2: Usuário com status 'bloqueado' recebe mensagem específica de conta bloqueada após inserir login e senha corretos."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF3: O sistema deverá apresentar um aviso destacado ao cliente bloqueado, explicando que o acesso está impossibilitado devido à suspensão da conta. CA3: Mensagem visível e explícita deve ser exibida após tentativa de autenticação de conta suspensa."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: O sistema deverá não permitir o carregamento da área logada se a conta do cliente estiver com status de bloqueio. CA4: Mesmo com credenciais corretas, a navegação não avança para o painel do usuário bloqueado, apresentando o aviso correspondente."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: O sistema deverá registrar toda tentativa de login feita por contas bloqueadas, incluindo data, hora e mensagem retornada ao usuário. CA5: Cada tentativa aparece em log de auditoria com mensagem de bloqueio exibida ao cliente."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU6: COMO UM cliente cuja conta está suspensa, DESEJO ser informado que não posso acessar o sistema PARA saber o motivo da restrição. CA6: Ao tentar entrar com conta suspensa, recebo mensagem clara de bloqueio sem acesso ao conteúdo restrito."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU7: COMO UM usuário tentando autenticar uma conta bloqueada, DESEJO receber uma notificação que explique o bloqueio PARA entender por que não tenho acesso. CA7: O sistema apresenta uma mensagem detalhada e não permite o login mesmo que os dados estejam corretos."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU8: COMO UM consumidor bloqueado, DESEJO saber que minha conta está impedida de acesso PARA que eu possa procurar suporte. CA8: Mensagem de conta bloqueada orienta buscar atendimento após tentativa de login bloqueado."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU9: COMO UM cliente com conta suspensa tentando entrar, DESEJO que o sistema mostre um alerta indicando o bloqueio PARA não ficar em dúvida sobre o motivo do insucesso. CA9: Alerta aparece imediatamente após login de conta suspensa."
+ },
+ {
+  "esperado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "secret_sauce"
+  ],
+  "texto": "HU10: COMO UM usuário bloqueado, DESEJO ver uma explicação ao tentar entrar no site PARA não tentar novamente com as mesmas credenciais. CA10: Explicação exibida na tela de login quando os dados informados pertencem a uma conta suspensa."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF1: O sistema deverá permitir o acesso do cliente quando as credenciais informadas correspondem às previamente cadastradas. CA1: Ao fornecer dados de acesso válidos, o usuário é autenticado com sucesso."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF2: O sistema deverá exibir a relação de produtos disponíveis após o login ser efetuado com credenciais corretas do cliente. CA2: Ao identificar o acesso autorizado, a tela principal apresenta a listagem de itens em estoque."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "locked_out_user",
+   "wrong_password"
+  ],
+  "texto": "RF3: O sistema não deverá conceder acesso à listagem de produtos se o cliente fornecer dados de acesso incorretos. CA3: Com credenciais inválidas, o acesso à área de produtos deve ser bloqueado e exibida mensagem de erro."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF4: O sistema deverá autenticar o cliente corretamente apenas quando o par de informações de acesso corresponder aos registros existentes. CA4: O usuário somente visualiza a página de produtos após autenticação legítima."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "RF5: O sistema deverá mostrar a lista completa de produtos sempre que o login for realizado utilizando informações de acesso precisas. CA5: Clientes autenticados verão todos os produtos sem restrições após login."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU6: COMO UM cliente registrado, DESEJO realizar o login utilizando minhas credenciais corretas PARA acessar a lista de produtos disponíveis. CA6: Com dados de acesso legítimos, a página de catálogo é visualizada."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU7: COMO UM usuário do e-commerce, DESEJO que o sistema impeça a entrada se eu digitar informações de acesso erradas PARA proteger meus dados e produtos. CA7: Diante de dados equivocados, o catálogo não é mostrado."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU8: COMO UM comprador autenticado, DESEJO visualizar todos os produtos após entrar na loja com minhas credenciais verdadeiras PARA realizar compras. CA8: Lista de produtos aparece apenas após login válido."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU9: COMO UM cliente que acessou corretamente, DESEJO acessar o catálogo imediatamente após o login PARA explorar as opções de compra. CA9: Após autenticação correta, o catálogo é automaticamente apresentado."
+ },
+ {
+  "esperado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "selecionado": [
+   "standard_user",
+   "secret_sauce"
+  ],
+  "texto": "HU10: COMO UM visitante com cadastro, DESEJO ser autenticado através dos meus dados registrados PARA ter acesso à oferta de produtos da loja. CA10: A exibição dos produtos ocorre unicamente para acessos válidos."
+ }
+]

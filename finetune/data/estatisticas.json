@@ -1,0 +1,7 @@
+{
+ "exemplos_treino": 344,
+ "exemplos_val": 40,
+ "requisitos": 192,
+ "cenarios": 48,
+ "recuperacao_completa": "170/192"
+}

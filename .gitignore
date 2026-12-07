@@ -1,0 +1,47 @@
+# Environment variables — never commit real API keys
+.env
+
+# Virtual environment
+env_langgraph/
+venv/
+.venv/
+
+# ChromaDB vector store — rebuilt automatically on first run
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+
+# Temporary generated specs (individual test runs, not experiment results)
+specs/*_generated.cy.js
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# v2
+chroma_db_v2/
+finetune/data/_cypress.json
+finetune/finetune_pacote.zip
+# batch outputs overwritten on every Cypress run (the permanent record is in the .jsonl files)
+results/_cypress_lote.json
+results/_cypress_reparo.json
+
+# Logs are kept as experiment records; only the process id file is excluded
+logs/*.pid
+
+# Model weights are too large for git: see MODELOS.md
+*.gguf
+*.safetensors
+
+# Claude Code local settings (personal paths)
+.claude/
+
+# Office lock files
+~$*

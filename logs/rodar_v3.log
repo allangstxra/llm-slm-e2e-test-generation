@@ -1,0 +1,351 @@
+##### 15:40 openai
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   3.1s | attempts 1 | final errors: 0
+
+=== HU2_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   3.3s | attempts 1 | final errors: 0
+
+=== HU3_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   2.5s | attempts 1 | final errors: 0
+
+=== HU4_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   2.8s | attempts 1 | final errors: 0
+
+=== HU5_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   10.1s | attempts 1 | final errors: 0
+
+=== RF1_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF2_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   2.7s | attempts 1 | final errors: 0
+
+=== RF3_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   2.3s | attempts 1 | final errors: 0
+
+=== RF4_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF5_openai_livre_exec1
+[LLM v2] openai / livre / attempt 1
+   8.8s | attempts 1 | final errors: 0
+
+=== HU1_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.4s | attempts 1 | final errors: 0
+
+=== HU2_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU3_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.3s | attempts 1 | final errors: 0
+
+=== HU4_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.2s | attempts 1 | final errors: 0
+
+=== HU5_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   7.1s | attempts 1 | final errors: 0
+
+=== RF1_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== RF2_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.5s | attempts 1 | final errors: 0
+
+=== RF3_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== RF4_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== RF5_openai_livre_exec2
+[LLM v2] openai / livre / attempt 1
+   9.0s | attempts 1 | final errors: 0
+
+=== HU1_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== HU2_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.8s | attempts 1 | final errors: 0
+
+=== HU3_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.9s | attempts 1 | final errors: 0
+
+=== HU4_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.3s | attempts 1 | final errors: 0
+
+=== HU5_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   8.9s | attempts 1 | final errors: 0
+
+=== RF1_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== RF2_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   4.3s | attempts 1 | final errors: 0
+
+=== RF3_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.5s | attempts 1 | final errors: 0
+
+=== RF4_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   2.5s | attempts 1 | final errors: 0
+
+=== RF5_openai_livre_exec3
+[LLM v2] openai / livre / attempt 1
+   8.8s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (openai/livre)...
+
+=== HU1_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.4s | attempts 1 | final errors: 0
+
+=== HU2_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU3_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU4_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.3s | attempts 1 | final errors: 0
+
+=== HU5_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   7.9s | attempts 1 | final errors: 0
+
+=== RF1_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.9s | attempts 1 | final errors: 0
+
+=== RF2_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   3.7s | attempts 1 | final errors: 0
+
+=== RF3_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== RF4_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF5_openai_estruturado_exec1
+[LLM v2] openai / estruturado / attempt 1
+   6.2s | attempts 1 | final errors: 0
+
+=== HU1_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.4s | attempts 1 | final errors: 0
+
+=== HU2_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU3_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.6s | attempts 1 | final errors: 0
+
+=== HU4_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU5_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   8.0s | attempts 1 | final errors: 0
+
+=== RF1_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== RF2_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.5s | attempts 1 | final errors: 0
+
+=== RF3_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== RF4_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   2.2s | attempts 1 | final errors: 0
+
+=== RF5_openai_estruturado_exec2
+[LLM v2] openai / estruturado / attempt 1
+   7.0s | attempts 1 | final errors: 0
+
+=== HU1_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.0s | attempts 1 | final errors: 0
+
+=== HU2_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.4s | attempts 1 | final errors: 0
+
+=== HU3_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.9s | attempts 1 | final errors: 0
+
+=== HU4_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.2s | attempts 1 | final errors: 0
+
+=== HU5_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   6.7s | attempts 1 | final errors: 0
+
+=== RF1_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.7s | attempts 1 | final errors: 0
+
+=== RF2_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   1.8s | attempts 1 | final errors: 0
+
+=== RF3_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.1s | attempts 1 | final errors: 0
+
+=== RF4_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   2.6s | attempts 1 | final errors: 0
+
+=== RF5_openai_estruturado_exec3
+[LLM v2] openai / estruturado / attempt 1
+   8.8s | attempts 1 | final errors: 0
+
+### Cypress run of 30 specs (openai/estruturado)...
+Starting qwen on port 8082
+##### 15:55 qwen
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   38.9s | attempts 1 | final errors: 0
+
+=== HU2_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   28.7s | attempts 1 | final errors: 0
+
+=== HU3_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   50.8s | attempts 1 | final errors: 0
+
+=== HU4_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   38.3s | attempts 1 | final errors: 0
+
+=== HU5_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   369.4s | attempts 1 | final errors: 0
+
+=== RF1_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   23.7s | attempts 1 | final errors: 0
+
+=== RF2_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   32.0s | attempts 1 | final errors: 0
+
+=== RF3_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   69.2s | attempts 1 | final errors: 0
+
+=== RF4_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+   32.1s | attempts 1 | final errors: 0
+
+=== RF5_qwen_livre_exec1
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   913.6s | attempts 2 | final errors: 1
+
+=== HU1_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   53.2s | attempts 1 | final errors: 0
+
+=== HU2_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   41.6s | attempts 1 | final errors: 0
+
+=== HU3_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   41.2s | attempts 1 | final errors: 0
+
+=== HU4_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   41.2s | attempts 1 | final errors: 0
+
+=== HU5_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2
+   919.2s | attempts 2 | final errors: 1
+
+=== RF1_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   33.3s | attempts 1 | final errors: 0
+
+=== RF2_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   54.6s | attempts 1 | final errors: 0
+
+=== RF3_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   44.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   50.8s | attempts 1 | final errors: 0
+
+=== RF5_qwen_livre_exec2
+[LLM v2] qwen / livre / attempt 1
+   381.7s | attempts 1 | final errors: 0
+
+=== HU1_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   36.2s | attempts 1 | final errors: 0
+
+=== HU2_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   51.7s | attempts 1 | final errors: 0
+
+=== HU3_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   46.1s | attempts 1 | final errors: 0
+
+=== HU4_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+   43.4s | attempts 1 | final errors: 0
+
+=== HU5_qwen_livre_exec3
+[LLM v2] qwen / livre / attempt 1
+[LLM v2] qwen / livre / attempt 2

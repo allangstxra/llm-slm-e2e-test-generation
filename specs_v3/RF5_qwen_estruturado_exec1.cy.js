@@ -1,0 +1,16 @@
+describe("CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar", () => {
+  it("CA5.1: deve exibir todos os produtos disponíveis para que o usuário selecione aqueles que ele deseja comprar", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-backpack").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#first-name").type("Silva")
+    cy.get("#last-name").type("João")
+    cy.get("#postal-code").type("01001-000")
+    cy.get("#continue").click()
+    cy.get(".complete-header").should("contain", "Your order has been dispatched, and will arrive just as fast as the pony can get there!")
+  })
+})

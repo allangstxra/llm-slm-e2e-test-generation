@@ -1,0 +1,8 @@
+describe("RF4: Login inválido por nome de usuário bloqueado", () => {
+  it("CA4: deve apresentar a mensagem ‘Epic sadface: Sorry, this user has been locked out’ ao tentar logar com um nome de usuário e senha válidos.", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get(".error-message-container").should("contain", "Epic sadface: Sorry, this user has been locked out")
+  })
+})

@@ -1,0 +1,8 @@
+describe("RF3: Login inválido", () => {
+  it("CA3: deve apresentar a mensagem ‘Epic sadface: Username and password do not match any user in this service’ ao tentar logar com um nome de usuário e a", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("password")
+    cy.get("#login-button").click()
+    cy.get(".error-message-container").should("contain", "Epic sadface: Username and password do not match any user in this service")
+  })
+})

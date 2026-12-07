@@ -1,0 +1,8 @@
+{
+  "name": "cypress-spec-runner",
+  "private": true,
+  "description": "Runs generated specs against saucedemo.com to measure pass rate (used by src/avaliar.py)",
+  "devDependencies": {
+    "cypress": "15.14.2"
+  }
+}

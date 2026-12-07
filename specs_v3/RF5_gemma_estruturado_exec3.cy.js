@@ -1,0 +1,17 @@
+describe("RF5: O sistema deverá permitir que o usuário realize uma compra com sucesso.", () => {
+  it("CA5.1", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#first-name").type("user")
+    cy.get("#last-name").type("user")
+    cy.get("#checkout").click()
+    cy.url().should("include", "/products/inventory.html")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-backpack").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#last-name").type("user")
+    cy.get("#postal-code").type("01001-000")
+    cy.get("#continue").click()
+    cy.get(".error-message-container").should("contain", "Error: First Name is required")
+  })
+})

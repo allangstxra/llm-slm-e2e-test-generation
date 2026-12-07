@@ -1,0 +1,290 @@
+{
+ "login_usuario_vazio": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "login_senha_vazia": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "login_tudo_vazio": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "login_fechar_erro": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "logout": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "reset_estado": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "menu_todos_itens": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "carrinho_vazio": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "continuar_comprando": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "dois_produtos_contador": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "remover_do_carrinho": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "cancelar_informacoes": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "cancelar_resumo": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "erro_sobrenome": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "erro_cep": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "erro_primeiro_nome": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "voltar_inicio_pos_compra": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "ordenar_az": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "ordenar_za": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "ordenar_lohi": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "ordenar_hilo": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "adicionar_sauce-labs-backpack": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "remover_lista_sauce-labs-backpack": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_sauce-labs-backpack": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "carrinho_sauce-labs-backpack": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "resumo_sauce-labs-backpack": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "adicionar_sauce-labs-bike-light": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "remover_lista_sauce-labs-bike-light": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_sauce-labs-bike-light": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "carrinho_sauce-labs-bike-light": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "resumo_sauce-labs-bike-light": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "adicionar_sauce-labs-bolt-t-shirt": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "remover_lista_sauce-labs-bolt-t-shirt": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_sauce-labs-bolt-t-shirt": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "carrinho_sauce-labs-bolt-t-shirt": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "resumo_sauce-labs-bolt-t-shirt": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "adicionar_sauce-labs-fleece-jacket": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "remover_lista_sauce-labs-fleece-jacket": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_sauce-labs-fleece-jacket": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "carrinho_sauce-labs-fleece-jacket": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "resumo_sauce-labs-fleece-jacket": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "adicionar_sauce-labs-onesie": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "remover_lista_sauce-labs-onesie": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_sauce-labs-onesie": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "carrinho_sauce-labs-onesie": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "resumo_sauce-labs-onesie": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_voltar": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ },
+ "detalhes_adicionar": {
+  "testes": 1,
+  "passou": 1,
+  "falhou": 0,
+  "erro": ""
+ }
+}

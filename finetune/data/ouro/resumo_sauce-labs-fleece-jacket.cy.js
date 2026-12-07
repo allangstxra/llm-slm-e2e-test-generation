@@ -1,0 +1,18 @@
+describe("A tela Checkout: Overview mostra o total de $53.99 para o produto 'Sauce Labs Fleece Jacket' (jaqueta de fleece)", () => {
+  it("deve exibir o total do pedido", () => {
+    cy.visit("https://www.saucedemo.com")
+    cy.get("#user-name").type("standard_user")
+    cy.get("#password").type("secret_sauce")
+    cy.get("#login-button").click()
+    cy.get("#add-to-cart-sauce-labs-fleece-jacket").click()
+    cy.get("#shopping_cart_container").click()
+    cy.get("#checkout").click()
+    cy.get("#first-name").type("Carla")
+    cy.get("#last-name").type("Dias")
+    cy.get("#postal-code").type("01310-100")
+    cy.get("#continue").click()
+    cy.url().should("include", "/checkout-step-two.html")
+    cy.get(".inventory_item_name").should("contain", "Sauce Labs Fleece Jacket")
+    cy.get(".summary_total_label").should("contain", "Total: $53.99")
+  })
+})

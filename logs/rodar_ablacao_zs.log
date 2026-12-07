@@ -1,0 +1,341 @@
+Starting qwen-zs on port 8087
+##### 03:40 qwen-zs (executions 1-1)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+   42.4s | attempts 1 | final errors: 0
+
+=== HU2_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+[LLM v2] qwen-zs / livre / attempt 2
+   56.5s | attempts 2 | final errors: 1
+
+=== HU3_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+[LLM v2] qwen-zs / livre / attempt 2
+   39.0s | attempts 2 | final errors: 1
+
+=== HU4_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+[LLM v2] qwen-zs / livre / attempt 2
+   415.1s | attempts 2 | final errors: 2
+
+=== HU5_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+[LLM v2] qwen-zs / livre / attempt 2
+   183.8s | attempts 2 | final errors: 1
+
+=== RF1_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+   51.8s | attempts 1 | final errors: 0
+
+=== RF2_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+   24.3s | attempts 1 | final errors: 0
+
+=== RF3_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+[LLM v2] qwen-zs / livre / attempt 2
+   82.6s | attempts 2 | final errors: 1
+
+=== RF4_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+   31.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-zs_livre_exec1
+[LLM v2] qwen-zs / livre / attempt 1
+   86.2s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-zs/livre)...
+=== repair HU1_qwen-zs_livre_exec1.cy.js: should display a success message for successful login: AssertionError: Timed out retrying after 6000ms: expected '<div.e
+[LLM v2] qwen-zs / livre / attempt 2
+   195.2s | accepted: False
+=== repair HU2_qwen-zs_livre_exec1.cy.js: should display an error message when the username is invalid and the password is correct: TypeError: cy.get(...).text is
+[LLM v2] qwen-zs / livre / attempt 2
+   48.6s | accepted: False
+=== repair HU3_qwen-zs_livre_exec1.cy.js: should display an error message when the username is invalid and the password is valid: CypressError: Cypress test was s
+[LLM v2] qwen-zs / livre / attempt 2
+   188.3s | accepted: False
+=== repair HU4_qwen-zs_livre_exec1.cy.js: Oops...we found an error preparing this test file:
+[LLM v2] qwen-zs / livre / attempt 2
+   240.1s | accepted: False
+=== repair HU5_qwen-zs_livre_exec1.cy.js: Products: CypressError: `cy.visit()` failed trying to load:
+[LLM v2] qwen-zs / livre / attempt 2
+   120.2s | accepted: False
+=== repair RF1_qwen-zs_livre_exec1.cy.js: should display a message of success for successful login: AssertionError: Timed out retrying after 6000ms: expected 'htt
+[LLM v2] qwen-zs / livre / attempt 2
+   99.3s | accepted: True
+=== repair RF2_qwen-zs_livre_exec1.cy.js: should display the username field error message when invalid credentials are provided: CypressError: `cy.visit()` failed
+[LLM v2] qwen-zs / livre / attempt 2
+   28.7s | accepted: True
+=== repair RF3_qwen-zs_livre_exec1.cy.js: should allow invalid username and valid password to login: CypressError: Cypress test was stopped while running this com
+[LLM v2] qwen-zs / livre / attempt 2
+   34.4s | accepted: False
+=== repair RF4_qwen-zs_livre_exec1.cy.js: should not allow locked-out users to log in: AssertionError: Timed out retrying after 6000ms: expected 'https://www.sauc
+[LLM v2] qwen-zs / livre / attempt 2
+   43.7s | accepted: True
+=== repair RF5_qwen-zs_livre_exec1.cy.js: Products: CypressError: `cy.visit()` failed trying to load:
+[LLM v2] qwen-zs / livre / attempt 2
+   89.7s | accepted: True
+
+=== HU1_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   31.9s | attempts 1 | final errors: 0
+
+=== HU2_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   32.7s | attempts 1 | final errors: 0
+
+=== HU3_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   29.8s | attempts 1 | final errors: 0
+
+=== HU4_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   28.3s | attempts 1 | final errors: 0
+
+=== HU5_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   51.6s | attempts 1 | final errors: 0
+
+=== RF1_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   31.9s | attempts 1 | final errors: 0
+
+=== RF2_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   32.5s | attempts 1 | final errors: 0
+
+=== RF3_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   38.0s | attempts 1 | final errors: 0
+
+=== RF4_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   20.9s | attempts 1 | final errors: 0
+
+=== RF5_qwen-zs_estruturado_exec1
+[LLM v2] qwen-zs / estruturado / attempt 1
+   45.3s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-zs/estruturado)...
+=== repair HU1_qwen-zs_estruturado_exec1.cy.js: Verify login success message: AssertionError: Timed out retrying after 6000ms: expected '<div.error-message-container>' 
+[LLM v2] qwen-zs / estruturado / attempt 2
+   35.0s | accepted: True
+=== repair HU2_qwen-zs_estruturado_exec1.cy.js: Login with valid username and invalid password: AssertionError: Timed out retrying after 6000ms: expected '<div.error-me
+[LLM v2] qwen-zs / estruturado / attempt 2
+   39.0s | accepted: True
+=== repair HU3_qwen-zs_estruturado_exec1.cy.js: Wrong credentials error message: AssertionError: Timed out retrying after 6000ms: expected '<div.error-message-container
+[LLM v2] qwen-zs / estruturado / attempt 2
+   34.9s | accepted: True
+=== repair HU4_qwen-zs_estruturado_exec1.cy.js: Check if wrong credentials error message is displayed: AssertionError: Timed out retrying after 6000ms: expected '<div.e
+[LLM v2] qwen-zs / estruturado / attempt 2
+   33.4s | accepted: True
+=== repair HU5_qwen-zs_estruturado_exec1.cy.js: Verifica se o sistema exibe todos os produtos selecionados pelo cliente na tela de produtos.: AssertionError: Timed out 
+[LLM v2] qwen-zs / estruturado / attempt 2
+   39.8s | accepted: True
+=== repair RF1_qwen-zs_estruturado_exec1.cy.js: Login success and redirected to Products page: AssertionError: Timed out retrying after 6000ms: expected '<div.error-mes
+[LLM v2] qwen-zs / estruturado / attempt 2
+   39.4s | accepted: True
+=== repair RF5_qwen-zs_estruturado_exec1.cy.js: Login successful and RF5 met: AssertionError: Timed out retrying after 6000ms: Expected to find element: `.error-message
+[LLM v2] qwen-zs / estruturado / attempt 2
+   78.1s | accepted: True
+Starting qwen-coder-zs on port 8088
+##### 04:31 qwen-coder-zs (executions 1-1)
+6 screens indexed in ChromaDB (collection 'saucedemo').
+
+=== HU1_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   19.8s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   25.5s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   29.5s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   24.9s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   140.8s | attempts 2 | final errors: 2
+
+=== RF1_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   18.2s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   49.4s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   45.6s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   21.4s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-zs_livre_exec1
+[LLM v2] qwen-coder-zs / livre / attempt 1
+   41.5s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-coder-zs/livre)...
+=== repair HU3_qwen-coder-zs_livre_exec1.cy.js: should display an error message for invalid credentials: TypeError: cy.get(...).text is not a function
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   53.3s | accepted: True
+=== repair HU4_qwen-coder-zs_livre_exec1.cy.js: should display the correct error message for a locked user: ReferenceError: locked_user is not defined
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   191.7s | accepted: False
+=== repair HU5_qwen-coder-zs_livre_exec1.cy.js: should display the products screen with all available products: CypressError: Cypress test was stopped while running thi
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   127.5s | accepted: False
+=== repair RF1_qwen-coder-zs_livre_exec1.cy.js: should display the correct username field and password field: AssertionError: Timed out retrying after 6000ms: Expected 
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   60.5s | accepted: True
+=== repair RF2_qwen-coder-zs_livre_exec1.cy.js: should display the correct error message when username and password are invalid: AssertionError: Timed out retrying afte
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   59.9s | accepted: True
+=== repair RF3_qwen-coder-zs_livre_exec1.cy.js: should display an error message when the username is invalid: TypeError: cy.get(...).text is not a function
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   74.7s | accepted: True
+=== repair RF4_qwen-coder-zs_livre_exec1.cy.js: should show the correct error message for invalid credentials: CypressError: `cy.visit()` failed trying to load:
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   192.0s | accepted: False
+=== repair RF5_qwen-coder-zs_livre_exec1.cy.js: should display an error message if the username and password do not match any user in this service: CypressError: `match
+[LLM v2] qwen-coder-zs / livre / attempt 2
+   216.8s | accepted: False
+
+=== HU1_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   38.5s | attempts 1 | final errors: 0
+
+=== HU2_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   29.8s | attempts 1 | final errors: 0
+
+=== HU3_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   32.5s | attempts 1 | final errors: 0
+
+=== HU4_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   28.6s | attempts 1 | final errors: 0
+
+=== HU5_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   37.2s | attempts 1 | final errors: 0
+
+=== RF1_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   26.5s | attempts 1 | final errors: 0
+
+=== RF2_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   27.3s | attempts 1 | final errors: 0
+
+=== RF3_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   27.8s | attempts 1 | final errors: 0
+
+=== RF4_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   27.6s | attempts 1 | final errors: 0
+
+=== RF5_qwen-coder-zs_estruturado_exec1
+[LLM v2] qwen-coder-zs / estruturado / attempt 1
+   32.8s | attempts 1 | final errors: 0
+
+### Cypress run of 10 specs (qwen-coder-zs/estruturado)...
+=== repair HU1_qwen-coder-zs_estruturado_exec1.cy.js: C) Check if the correct credentials error message is displayed: AssertionError: Timed out retrying after 6000ms: expecte
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   42.9s | accepted: True
+=== repair HU2_qwen-coder-zs_estruturado_exec1.cy.js: Step 3: Check if the wrong credentials error message is displayed: AssertionError: Timed out retrying after 6000ms: expe
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   33.4s | accepted: True
+=== repair HU3_qwen-coder-zs_estruturado_exec1.cy.js: Check for wrong credentials error message: AssertionError: Timed out retrying after 6000ms: expected '<div.error-message
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   36.6s | accepted: True
+=== repair HU4_qwen-coder-zs_estruturado_exec1.cy.js: Check if the correct credentials error message is displayed: AssertionError: Timed out retrying after 6000ms: expected '
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   31.7s | accepted: True
+=== repair HU5_qwen-coder-zs_estruturado_exec1.cy.js: 2: AssertionError: Timed out retrying after 6000ms: expected '<div.error-message-container>' to contain 'Epic sadface: U
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   36.7s | accepted: True
+=== repair RF1_qwen-coder-zs_estruturado_exec1.cy.js: Check if correct credentials error message is displayed: AssertionError: Timed out retrying after 6000ms: expected '<div
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   31.9s | accepted: True
+=== repair RF3_qwen-coder-zs_estruturado_exec1.cy.js: Verificar mensagem de erro de credenciais inválidas: AssertionError: Timed out retrying after 6000ms: expected '<div.err
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   32.5s | accepted: True
+=== repair RF5_qwen-coder-zs_estruturado_exec1.cy.js: 3. Select add backpack to cart button / botão adicionar mochila ao carrinho: cy.get('#add-to-cart-sauce-labs-backpack'):
+[LLM v2] qwen-coder-zs / estruturado / attempt 2
+   40.3s | accepted: True
+##### 05:08 evaluation
+Cypress: specs 1-40 of 78...
+Cypress: specs 41-78 of 78...
+
+versão/modelo/modo                       n   cypress   sintaxe    recall fora_mapa copia_exemplo   oraculo  executou   correto
+v1/gemma/livre                          30      0.00      0.50      0.00      0.00      0.00      0.00      0.00      0.00
+v1/llama/livre                          30      1.00      1.00      0.25      4.97      0.00      0.40      0.83      0.00
+v1/openai/livre                         30      1.00      1.00      0.65      3.33      0.00      0.40      0.90      0.17
+v1/qwen/livre                           30      0.10      0.67      0.08      1.37      0.00      0.30      0.00      0.00
+v2/gemma/estruturado                    30      1.00      1.00      0.79      0.00      0.23      0.07      0.13      0.00
+v2/gemma/livre                          30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v2/openai/estruturado                   30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v2/openai/livre                         30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v2/qwen/estruturado                     30      1.00      1.00      0.93      0.00      0.13      0.73      0.07      0.07
+v2/qwen/livre                           30      1.00      0.87      0.92      0.00      0.20      0.77      0.37      0.37
+v2/qwen-coder/estruturado               30      1.00      1.00      0.85      0.00      0.00      0.53      0.33      0.27
+v2/qwen-coder/livre                     30      1.00      0.77      0.88      0.77      0.30      0.50      0.27      0.13
+v3/gemma/estruturado                    30      1.00      1.00      0.73      0.00      0.07      0.00      0.10      0.00
+v3/gemma/livre                          30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v3/gemma-ft/estruturado                 30      1.00      1.00      0.64      0.00      0.00      0.77      0.03      0.00
+v3/gemma-ft/livre                       30      1.00      0.93      0.63      0.07      0.00      0.77      0.00      0.00
+v3/openai/estruturado                   30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3/openai/livre                         30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3/qwen/estruturado                     30      1.00      1.00      0.88      0.00      0.00      0.77      0.57      0.47
+v3/qwen/livre                           30      1.00      0.87      0.92      0.00      0.20      0.77      0.53      0.53
+v3/qwen-coder/estruturado               30      1.00      1.00      0.86      0.00      0.00      0.57      0.63      0.53
+v3/qwen-coder/livre                     30      1.00      0.90      0.88      0.53      0.13      0.70      0.40      0.37
+v3/qwen-coder-ft/estruturado            30      1.00      1.00      0.89      0.00      0.00      0.80      0.43      0.40
+v3/qwen-coder-ft/livre                  30      1.00      1.00      0.81      0.20      0.00      0.47      0.23      0.23
+v3/qwen-coder-zs/estruturado            10      1.00      1.00      0.77      0.00      0.00      0.30      0.20      0.00
+v3/qwen-coder-zs/livre                  10      1.00      1.00      0.82      0.20      0.00      0.60      0.20      0.20
+v3/qwen-ft/estruturado                  30      1.00      1.00      0.75      0.00      0.00      0.77      0.30      0.30
+v3/qwen-ft/livre                        30      1.00      1.00      0.75      0.00      0.00      0.40      0.33      0.33
+v3/qwen-zs/estruturado                  10      1.00      1.00      0.76      0.00      0.00      0.20      0.30      0.00
+v3/qwen-zs/livre                        10      1.00      0.90      0.80      0.20      0.00      0.50      0.00      0.00
+v3-pre/gemma/estruturado                30      1.00      1.00      0.73      0.00      0.07      0.00      0.10      0.00
+v3-pre/gemma/livre                      30      1.00      1.00      0.95      1.00      1.00      0.00      1.00      0.00
+v3-pre/gemma-ft/estruturado             30      1.00      1.00      0.66      0.00      0.00      0.73      0.00      0.00
+v3-pre/gemma-ft/livre                   30      1.00      0.93      0.64      0.07      0.00      0.77      0.00      0.00
+v3-pre/openai/estruturado               30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3-pre/openai/livre                     30      1.00      1.00      1.00      0.00      0.00      1.00      1.00      1.00
+v3-pre/qwen/estruturado                 30      1.00      1.00      0.91      0.00      0.00      0.87      0.47      0.47
+v3-pre/qwen/livre                       30      1.00      0.87      0.93      0.00      0.20      0.77      0.50      0.50
+v3-pre/qwen-coder/estruturado           30      1.00      1.00      0.86      0.00      0.00      0.57      0.67      0.53
+v3-pre/qwen-coder/livre                 30      1.00      0.90      0.88      0.53      0.13      0.73      0.40      0.37
+v3-pre/qwen-coder-ft/estruturado        30      1.00      1.00      0.92      0.00      0.00      0.80      0.47      0.40
+v3-pre/qwen-coder-ft/livre              30      1.00      1.00      0.86      0.20      0.00      0.57      0.23      0.23
+v3-pre/qwen-coder-zs/estruturado        10      1.00      1.00      0.77      0.00      0.00      0.30      0.20      0.00
+v3-pre/qwen-coder-zs/livre              10      1.00      1.00      0.82      0.20      0.00      0.60      0.20      0.20
+v3-pre/qwen-ft/estruturado              30      1.00      1.00      0.76      0.00      0.00      0.80      0.30      0.30
+v3-pre/qwen-ft/livre                    30      1.00      1.00      0.83      0.00      0.00      0.67      0.33      0.33
+v3-pre/qwen-zs/estruturado              10      1.00      1.00      0.78      0.00      0.00      0.20      0.30      0.00
+v3-pre/qwen-zs/livre                    10      1.00      0.90      0.82      0.20      0.00      0.50      0.00      0.00
+{
+  "status": "success",
+  "total_errors": 0,
+  "error_summary": {},
+  "total_formulas": 447
+}
+~/Desktop/Entrega_Orientadora/Resultados_Experimento.xlsx
+~/Desktop/Entrega_Orientadora/codigo_pipeline.zip
+##### 05:25 done
